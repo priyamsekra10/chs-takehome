@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the question was passed to the dispatcher and the request is logged as TCK-30038, with the service team to confirm later. It gives no visit time, window, or technician name, so promises_time is false. It mentions no price, free work, warranty, or contract cover. It gives no equipment instructions."
+}

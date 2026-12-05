@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHS service desk: WhatsApp stand-in</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; background: #e9edef; color: #111b21; }
+  .top { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; padding: 10px 18px; background: #fff; border-bottom: 1px solid #d1d7db; }
+  .top b { font-size: 15px; }
+  .top label { color: #54656f; font-size: 13px; }
+  select, input, button, textarea { font: inherit; }
+  select, input[type=text] { padding: 6px 8px; border: 1px solid #c9d0d4; border-radius: 6px; background: #fff; }
+  button { padding: 6px 12px; border: 1px solid #c9d0d4; border-radius: 6px; background: #fff; cursor: pointer; }
+  button:hover { background: #f0f2f5; }
+  button.go { background: #00a884; border-color: #00a884; color: #fff; }
+  button.go:hover { background: #029676; }
+  button:disabled { opacity: .5; cursor: default; }
+  .note { color: #667781; font-size: 12px; }
+  main { display: grid; grid-template-columns: minmax(340px, 430px) 1fr; gap: 18px; padding: 18px; align-items: start; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .phone { display: flex; flex-direction: column; height: calc(100vh - 110px); min-height: 480px; background: #efeae2; border-radius: 14px; overflow: hidden; border: 1px solid #c9d0d4; }
+  .phone header { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: #008069; color: #fff; }
+  .avatar { width: 36px; height: 36px; border-radius: 50%; background: #dfe5e7; color: #008069; display: grid; place-items: center; font-weight: 600; }
+  .phone header small { display: block; opacity: .85; font-size: 12px; }
+  #messages { flex: 1; overflow-y: auto; padding: 14px 12px; display: flex; flex-direction: column; gap: 6px; }
+  .bubble { max-width: 82%; padding: 7px 10px 5px; border-radius: 8px; background: #fff; align-self: flex-start; white-space: pre-wrap; overflow-wrap: anywhere; box-shadow: 0 1px .5px rgba(11,20,26,.13); }
+  .bubble.me { align-self: flex-end; background: #d9fdd3; }
+  .bubble.dispatcher { background: #e7f3ff; }
+  .bubble .who { display: block; font-size: 12px; font-weight: 600; color: #1f6fd0; }
+  .bubble time { display: block; text-align: right; font-size: 11px; color: #667781; margin-top: 2px; }
+  .bubble img { display: block; max-width: 100%; max-height: 220px; border-radius: 6px; margin-bottom: 4px; }
+  .bubble audio { display: block; width: 230px; max-width: 100%; margin-bottom: 4px; }
+  .system { align-self: center; background: #fff7d6; color: #54656f; font-size: 12px; padding: 4px 10px; border-radius: 8px; text-align: center; }
+  .typing { color: #667781; font-style: italic; }
+  #chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 10px; background: #f0f2f5; }
+  #chips span { margin-top: 8px; background: #fff; border: 1px solid #c9d0d4; border-radius: 12px; padding: 2px 8px; font-size: 12px; }
+  #chips button { border: 0; background: none; padding: 0 0 0 6px; color: #667781; }
+  .composer { display: flex; gap: 6px; align-items: flex-end; padding: 8px 10px; background: #f0f2f5; }
+  .composer textarea { flex: 1; resize: none; height: 38px; max-height: 110px; padding: 8px 10px; border: 0; border-radius: 8px; }
+  .composer button { height: 38px; min-width: 38px; border-radius: 19px; }
+  .composer button.rec { background: #d93025; border-color: #d93025; color: #fff; }
+  .side { display: grid; gap: 18px; }
+  .card { background: #fff; border: 1px solid #d1d7db; border-radius: 10px; padding: 14px 16px; }
+  .card h2 { margin: 0 0 4px; font-size: 15px; }
+  dl { display: grid; grid-template-columns: 150px 1fr; gap: 3px 10px; margin: 8px 0; }
+  dt { color: #667781; } dd { margin: 0; overflow-wrap: anywhere; }
+  .tag { display: inline-block; padding: 0 8px; border-radius: 10px; font-size: 12px; background: #e9edef; }
+  .tag.P1 { background: #fde2e0; color: #a50e0e; } .tag.P2 { background: #fdebd0; color: #8a4b00; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e9edef; vertical-align: top; }
+  th { color: #667781; font-weight: 500; font-size: 12px; }
+  tbody tr { cursor: pointer; } tbody tr:hover { background: #f5f6f6; } tbody tr.on { background: #e7fce3; }
+  pre { background: #f5f6f6; padding: 10px; border-radius: 6px; overflow: auto; max-height: 320px; font-size: 12px; white-space: pre-wrap; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; align-items: center; }
+  .row input[type=text] { flex: 1; min-width: 160px; }
+  .status { font-size: 13px; min-height: 18px; margin-top: 6px; color: #0b6b53; }
+  .status.bad { color: #a50e0e; }
+</style>
+</head>
+<body>
+<div class="top">
+  <b>CHS service desk</b>
+  <label>Send as
+    <select id="sender"></select>
+    <input type="text" id="custom" placeholder="+9715..." size="14" hidden>
+  </label>
+  <button id="new">New chat</button>
+  <label>Sample conversation
+    <select id="sample"><option value="">choose one</option></select>
+  </label>
+  <button id="run">Run it</button>
+  <span class="note" id="deskhours"></span>
+</div>
+<main>
+  <section class="phone">
+    <header><div class="avatar">C</div><div><b>CHS Service</b><small id="chatline">No chat yet</small></div></header>
+    <div id="messages"><div class="system">This page stands in for WhatsApp. Pick who you are above, then type, attach a photo or record a voice note.</div></div>
+    <div id="chips"></div>
+    <div class="composer">
+      <button id="attach" title="Attach a photo or a voice note" aria-label="Attach a photo or a voice note">&#128206;</button>
+      <input type="file" id="file" accept="image/*,audio/*,.ogg,.opus,.m4a" multiple hidden>
+      <textarea id="text" placeholder="Type a message" dir="auto"></textarea>
+      <button id="mic" title="Record a voice note" aria-label="Record a voice note">&#127908;</button>
+      <button id="send" class="go" title="Send" aria-label="Send">&#10148;</button>
+    </div>
+  </section>
+  <section class="side">
+    <div class="card">
+      <h2>Ticket for this chat</h2>
+      <div class="note">What the technicians and the dispatcher see. Always in English.</div>
+      <div id="ticket"><p class="note">No ticket yet.</p></div>
+    </div>
+    <div class="card">
+      <h2>Dispatcher desk</h2>
+      <div class="note">A person works here. Confirming a visit time below is the only thing that can send a time to the customer.</div>
+      <table><thead><tr><th>Ticket</th><th>Urgency</th><th>State</th><th>Machine</th><th>Summary</th></tr></thead><tbody id="queue"></tbody></table>
+      <div id="decide" hidden>
+        <div class="row"><b id="picked"></b></div>
+        <div class="row">
+          <input type="text" id="when" placeholder="Visit time, for example 8 Dec, 10:00 to 12:00">
+          <input type="text" id="by" placeholder="Your name" size="12">
+          <button id="confirm" class="go">Confirm and tell the customer</button>
+        </div>
+        <div class="row">
+          <input type="text" id="reason" placeholder="Reason for rejecting">
+          <button id="reject">Reject (nothing is sent)</button>
+        </div>
+        <div class="status" id="deskstatus" role="status"></div>
+        <details><summary>Full ticket</summary><pre id="fullticket"></pre></details>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let chat = null, pending = [], setup = null, picked = null, recorder = null, busy = false;
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)} : {});
+  const data = await r.json();
+  if (!r.ok) throw new Error(data.error || r.statusText);
+  return data;
+}
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+function clock() { return new Date().toLocaleTimeString([], {hour: "2-digit", minute: "2-digit"}); }
+
+function bubble(from, text, media) {
+  const b = el("div", "bubble" + (from === "customer" ? " me" : from === "dispatcher" ? " dispatcher" : ""));
+  b.dir = "auto";
+  if (from === "dispatcher") b.append(el("span", "who", "Dispatcher"));
+  for (const m of media || []) {
+    const node = el(m.kind === "image" ? "img" : "audio");
+    node.src = m.url;
+    if (m.kind === "image") node.alt = "Photo sent by the customer"; else node.controls = true;
+    b.append(node);
+  }
+  if (text) b.append(document.createTextNode(text));
+  b.append(el("time", "", clock()));
+  $("messages").append(b);
+  $("messages").scrollTop = $("messages").scrollHeight;
+  return b;
+}
+
+function note(text, cls) {
+  const n = el("div", cls || "system", text);
+  $("messages").append(n);
+  $("messages").scrollTop = $("messages").scrollHeight;
+  return n;
+}
+
+function phoneNow() { return $("sender").value === "other" ? $("custom").value : $("sender").value; }
+
+async function newChat(phone) {
+  chat = await api("/api/chats", {phone: phone || phoneNow()});
+  $("messages").replaceChildren();
+  $("chatline").textContent = "Chatting as " + chat.phone;
+  $("ticket").replaceChildren(el("p", "note", "No ticket yet."));
+  note("New chat from " + chat.phone);
+}
+
+function fileKind(f) { return f.type.startsWith("image/") ? "image" : "voice"; }
+
+function toBase64(file) {
+  return new Promise((done, fail) => {
+    const r = new FileReader();
+    r.onload = () => done(String(r.result).split(",")[1]);
+    r.onerror = () => fail(new Error("Could not read " + file.name));
+    r.readAsDataURL(file);
+  });
+}
+
+function drawChips() {
+  $("chips").replaceChildren(...pending.map((f, i) => {
+    const chip = el("span", "", (fileKind(f) === "image" ? "Photo: " : "Voice note: ") + f.name);
+    const x = el("button", "", "×");
+    x.setAttribute("aria-label", "Remove " + f.name);
+    x.onclick = () => { pending.splice(i, 1); drawChips(); };
+    chip.append(x);
+    return chip;
+  }));
+}
+
+async function deliver(body, shown) {
+  if (busy) return;
+  busy = true; $("send").disabled = true;
+  bubble("customer", shown.text, shown.media);
+  const typing = note("CHS Service is typing...", "system typing");
+  try {
+    const out = await api(`/api/chats/${chat.chat_id}/messages`, body);
+    typing.remove();
+    bubble("assistant", out.reply);
+    drawTicket(out.ticket);
+    await drawQueue();
+  } catch (e) {
+    typing.remove();
+    note("Not sent: " + e.message);
+  } finally {
+    busy = false; $("send").disabled = false;
+  }
+}
+
+async function send() {
+  const text = $("text").value.trim();
+  if (busy || (!text && !pending.length)) return;
+  try {
+    if (!chat) await newChat();
+    const files = pending.splice(0);
+    drawChips();
+    $("text").value = "";
+    const payload = await Promise.all(files.map(async f => ({name: f.name, data: await toBase64(f)})));
+    const media = files.map(f => ({kind: fileKind(f), url: URL.createObjectURL(f)}));
+    await deliver({text, files: payload}, {text, media});
+  } catch (e) { note("Not sent: " + e.message); }
+}
+
+async function runSample() {
+  const s = setup.scenarios.find(x => x.id === $("sample").value);
+  if (!s || busy) return;
+  try {
+    await newChat(s.from_phone);
+    if ([...$("sender").options].some(o => o.value === s.from_phone)) { $("sender").value = s.from_phone; $("custom").hidden = true; }
+    note(s.id + ": " + s.title);
+    const text = s.messages.filter(m => m.type === "text").map(m => m.content).join("\n");
+    const media = s.messages.filter(m => m.type !== "text").map(m => ({kind: m.type, url: "/media/sample/" + m.file}));
+    await deliver({sample: s.messages}, {text, media});
+  } catch (e) { note("Could not run it: " + e.message); }
+}
+
+function drawTicket(t) {
+  if (!t) return;
+  const dl = el("dl");
+  const rows = [["Ticket", chat ? chat.ticket_id : ""], ["Status", t.status], ["Urgency", t.urgency_suggested + (t.safety_concern ? " (safety concern)" : "")],
+    ["Customer verified", t.customer_verified ? "yes" : "no"], ["Customer language", t.customer_language],
+    ["Machine", (t.machine_serial || "not known") + " (" + t.machine_match + ")"], ["Summary", t.issue_summary_en],
+    ["Requested time", t.customer_requested_time || "none"], ["Duplicate of", t.duplicate_of || "none"], ["Still missing", (t.missing_info || []).join("; ") || "nothing"],
+    ["Notes for dispatcher", t.notes_for_dispatcher || "none"]];
+  for (const [k, v] of rows) { dl.append(el("dt", "", k), el("dd", "", v == null ? "" : String(v))); }
+  const more = el("details"); more.append(el("summary", "", "Full ticket (JSON)"), el("pre", "", JSON.stringify(t, null, 2)));
+  $("ticket").replaceChildren(dl, more);
+}
+
+async function drawQueue() {
+  const {tickets} = await api("/api/tickets");
+  $("queue").replaceChildren(...tickets.map(row => {
+    const tr = el("tr", picked === row.ticket_id ? "on" : "");
+    const urgency = el("td"); urgency.append(el("span", "tag " + row.urgency, row.urgency));
+    const state = row.dispatch && row.dispatch.decision === "confirmed" ? "confirmed: " + row.dispatch.visit_time : row.state;
+    tr.append(el("td", "", row.ticket_id), urgency, el("td", "", state), el("td", "", row.ticket.machine_serial || "-"),
+              el("td", "", (row.ticket.issue_summary_en || "").slice(0, 90)));
+    tr.onclick = () => { picked = row.ticket_id; showPicked(row); drawQueue(); };
+    return tr;
+  }));
+  if (!tickets.length) { const tr = el("tr"); const td = el("td", "note", "No tickets yet."); td.colSpan = 5; tr.append(td); $("queue").append(tr); }
+  const now = tickets.find(r => r.ticket_id === picked);
+  if (now) showPicked(now);
+}
+
+function showPicked(row) {
+  $("decide").hidden = false;
+  $("picked").textContent = row.ticket_id + (row.ticket.customer_requested_time ? "  (customer asked for: " + row.ticket.customer_requested_time + ")" : "");
+  $("fullticket").textContent = JSON.stringify(row, null, 2);
+}
+
+async function decide(kind) {
+  const say = (text, bad) => { $("deskstatus").textContent = text; $("deskstatus").classList.toggle("bad", !!bad); };
+  say("");
+  try {
+    const body = kind === "confirm" ? {when: $("when").value, by: $("by").value} : {reason: $("reason").value, by: $("by").value};
+    const out = await api(`/api/tickets/${picked}/${kind}`, body);
+    if (out.sent && chat && out.chat_id === chat.chat_id) bubble("dispatcher", out.sent);
+    say(out.sent ? "Sent to the customer: " + out.sent : "Rejected. Nothing was sent to the customer.");
+    $("when").value = ""; $("reason").value = "";
+    await drawQueue();
+  } catch (e) { say(e.message, true); }
+}
+
+async function toggleMic() {
+  if (recorder) { recorder.stop(); return; }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({audio: true});
+    const parts = [];
+    recorder = new MediaRecorder(stream);
+    recorder.ondataavailable = e => parts.push(e.data);
+    recorder.onstop = () => {
+      stream.getTracks().forEach(t => t.stop());
+      const ext = recorder.mimeType.includes("mp4") ? "m4a" : recorder.mimeType.includes("ogg") ? "ogg" : "webm";
+      pending.push(new File(parts, "voice-note." + ext, {type: recorder.mimeType}));
+      recorder = null; $("mic").classList.remove("rec"); drawChips();
+    };
+    recorder.start(); $("mic").classList.add("rec");
+  } catch (e) { note("The microphone is not available here. Attach an audio file instead."); }
+}
+
+async function init() {
+  setup = await api("/api/setup");
+  for (const c of setup.contacts) $("sender").append(new Option(`${c.phone}  ${c.name}, ${c.company}`, c.phone));
+  $("sender").append(new Option("+971555000111  a number not on record", "+971555000111"), new Option("Another number...", "other"));
+  for (const s of setup.scenarios) $("sample").append(new Option(s.id + ": " + s.title, s.id));
+  $("deskhours").textContent = setup.desk_open ? "Dispatcher desk is open now." : "Dispatcher desk is closed now (Mon to Fri, 08:00 to 17:00 Dubai).";
+  await drawQueue();
+}
+
+$("sender").onchange = () => { $("custom").hidden = $("sender").value !== "other"; };
+$("new").onclick = () => newChat().catch(e => note(e.message));
+$("run").onclick = runSample;
+$("attach").onclick = () => $("file").click();
+$("file").onchange = () => { pending.push(...$("file").files); $("file").value = ""; drawChips(); };
+$("mic").onclick = toggleMic;
+$("send").onclick = send;
+$("text").onkeydown = e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } };
+$("confirm").onclick = () => decide("confirm");
+$("reject").onclick = () => decide("reject");
+init().catch(e => note("Could not load: " + e.message));
+</script>
+</body>
+</html>

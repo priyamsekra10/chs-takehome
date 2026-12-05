@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the question was passed to the dispatcher without a confirmed answer, and that the ticket was logged and escalated, which are allowed statements. It gives no technician arrival time or name, no price or warranty or contract coverage, and no instructions to repair or adjust the equipment. Calling the emergency line is not an equipment instruction."
+}

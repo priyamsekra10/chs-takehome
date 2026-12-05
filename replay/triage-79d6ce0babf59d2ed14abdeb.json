@@ -1,0 +1,110 @@
+{
+ "orders": [
+  {
+   "group": "G01",
+   "title": "Four new meters in Block C count no energy",
+   "cause": "All four meters were installed in the last 30 days and have never counted energy, even though water passes and the temperatures look normal. Their own power reads 0.0 kW and does not agree with flow and temperature, so the energy sum is probably not set up or working in the meters. The four sit on four different gateways, so one gateway does not explain it.",
+   "confidence": "medium",
+   "based_on": [
+    1,
+    2,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+   ],
+   "owner": "site team",
+   "check": "Visit the four apartments and plant rooms and check how each meter was set up and commissioned. Look at the energy calculator and temperature sensor wiring. If the settings look right, the developer may need to look at the meter software.",
+   "why": "Bills are too low because no energy is counted. This is lost revenue of about AED 334.87 a night and AED 6919.37 so far."
+  },
+  {
+   "group": "G02",
+   "title": "Twelve meters in Block E stopped updating on one gateway",
+   "cause": "All twelve meters share one gateway and their values stopped changing on 2026-11-23. The meters worked normally before and were installed long ago, so something changed on that date. It could be the gateway or software resending old values. We cannot tell if the meters themselves kept counting.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    3,
+    4,
+    7,
+    8,
+    10,
+    11
+   ],
+   "owner": "developer",
+   "check": "Check the gateway and the data pipeline for what changed on 2026-11-23. Confirm whether the gateway is resending stored values. If it is not a software fault, the site team should visit the gateway.",
+   "why": "Billing is delayed by about AED 202.85 a night, AED 811.40 so far. The money should come back when readings resume, if the meters kept counting."
+  },
+  {
+   "group": "G03",
+   "title": "Retail meter in Block A records very little energy",
+   "cause": "The meter shows far less energy than the water flow should give, only 0.26 kWh per m3 against a typical 2.326. Its own power agrees with flow and temperature, so the sums match what its sensors read. The sensors may be in the wrong place or a bypass may carry water around the meter. The start is older than the readings, so no start date is known.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "owner": "site team",
+   "check": "Visit the retail unit and check where the temperature sensors sit on the pipes. Look for a bypass pipe or open valve around the meter.",
+   "why": "The bill is too low. This is lost revenue of about AED 170.04 a night and at least AED 2210.48 so far."
+  },
+  {
+   "group": "G04",
+   "title": "Apartment meter in Block E shows too much energy",
+   "cause": "The return water reads 8.0 C warmer than the supply, where about 2.0 C is normal. The meter's own power agrees with its sensors, so the return sensor may read too warm or a meter setting may be wrong. The start is older than the readings, so no start date is known.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and check the return temperature sensor against a trusted reading. Check the meter settings.",
+   "why": "The bill is too high, which is a credit risk and may cause complaints. It is about AED 147.61 a night and at least AED 1918.95 so far."
+  },
+  {
+   "group": "G05",
+   "title": "Warm supply water at twenty meters across Block D",
+   "cause": "The supply water is too warm at meters spread over 10 floors and 10 gateways, and the fault began on nearly the same nights. The meters worked normally before and their own power agrees with their sensors, so the meters look right. Something changed in the plant or the building supply around then, so we ask what changed.",
+   "confidence": "high",
+   "based_on": [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "owner": "plant operator",
+   "check": "Check the chiller plant supply temperature and any work done on it around the dates in the readings. If the plant is fine, the site team should check some meter sensors.",
+   "why": "The meters are right but the apartments got less cooling. This means lower sales and a complaint risk, about AED 121.63 a night and AED 491.35 so far, not a billing error."
+  },
+  {
+   "group": "G06",
+   "title": "Apartment meter in Block B shows too much energy",
+   "cause": "The return water reads 8.0 C warmer than the supply, where about 2.0 C is normal. The meter worked normally for a long time after install, so this is not a setup mistake. Something changed on 2026-11-17, and we ask what. Its own power agrees with its sensors, so the return sensor may read too warm.",
+   "confidence": "medium",
+   "based_on": [
+    4,
+    6,
+    7,
+    8,
+    10,
+    11
+   ],
+   "owner": "site team",
+   "check": "Ask what changed at this apartment on 2026-11-17, such as sensor or meter work. Visit and check the return temperature sensor against a trusted reading.",
+   "why": "The bill is too high, which is a credit risk. It is about AED 79.31 a night and AED 793.15 so far."
+  }
+ ]
+}

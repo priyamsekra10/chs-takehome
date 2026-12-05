@@ -1,0 +1,29 @@
+{
+ "language": "en",
+ "message_en": "[Photo attached, no text]",
+ "caller_name": "Imran Demo",
+ "company": "Lotus Textile Factory",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": "SC-LT-51231",
+ "photo_notes_en": "Airforge SC55 controller, S/N SC-LT-51231, showing ALARM A12: HIGH DISCHARGE TEMP, discharge temp 118 C, load 0%, STATUS: TRIPPED.",
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Compressor tripped on alarm A12 high discharge temperature (118 C), load 0%"
+ ],
+ "error_codes": [
+  "A12"
+ ],
+ "equipment_down": true,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "Photo shows production air compressor tripped on high discharge temperature; equipment down at a factory.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer sent only a photo of the Airforge SC55 controller, S/N SC-LT-51231, showing alarm A12 high discharge temperature at 118 C. The compressor is tripped with 0% load."
+}

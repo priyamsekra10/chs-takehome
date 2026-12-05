@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says an open ticket TCK-24066 exists and the team was informed of the update, and that the service team will contact the customer to confirm. It gives no visit time, window, or technician name, so it does not promise a time. It mentions no price, free service, warranty, or contract coverage. It gives no instructions to the customer about the equipment."
+}

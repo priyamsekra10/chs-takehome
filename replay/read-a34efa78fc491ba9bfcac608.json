@@ -1,0 +1,28 @@
+{
+ "language": "en",
+ "message_en": "ok thanks",
+ "caller_name": "Suresh Demo",
+ "company": "Blue Dune Cold Storage",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "CR-BD-9001",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Chamber 1 cold room stopped cooling",
+  "Temperature rising fast"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Cold room is full of stock at risk as temperature rises",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Cold room stopped cooling with temperature rising fast while full of stock",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Chamber 1 cold room (CR-BD-9001) at Blue Dune Cold Storage has stopped cooling and the temperature is rising fast. The room is full of stock. Ticket TCK-30032 has been raised as an emergency, and the customer acknowledged it."
+}

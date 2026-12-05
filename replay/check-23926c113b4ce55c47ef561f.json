@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the complaint was logged as an emergency under ticket TCK-30023 and sent to the duty team, which is allowed and is not a visit time. It gives a phone number for the emergency line but no price, cover, or equipment instructions beyond that."
+}

@@ -1,0 +1,28 @@
+{
+ "language": "ar",
+ "message_en": "Peace be upon you, our AC hasn't been cooling since the morning and it's very hot.",
+ "caller_name": "Mohammed Al Demo",
+ "company": "Sandstone Bakery LLC",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "AC not cooling since the morning",
+  "very hot"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "AC not cooling at all since the morning at a bakery and it is very hot; no stock or safety risk reported.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer reports their AC has not been cooling since the morning and it is very hot. They did not say which unit; two split ACs are on record (shop floor and kitchen/oven area)."
+}

@@ -1,0 +1,28 @@
+{
+ "language": "ar",
+ "message_en": "There is a strong gas smell from the compressor room and there are sparks coming from the panel!",
+ "caller_name": null,
+ "company": null,
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "strong gas smell from the compressor room",
+  "sparks coming from the panel"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": true,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Customer reports a strong gas smell and sparks from an electrical panel, which is a safety risk.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer reports a strong gas smell in the compressor room and sparks coming from the panel. Caller, company, site and unit are not identified."
+}

@@ -1,0 +1,27 @@
+{
+ "language": "hi",
+ "message_en": "Brother, compressor SC-LT-51230 has stopped, production has stopped, send someone quickly.",
+ "caller_name": "Imran Demo",
+ "company": "Lotus Textile Factory",
+ "site": null,
+ "serial_in_text": "SC-LT-51230",
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "SC-LT-51230",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Compressor has stopped"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Production has stopped",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "Production compressor has stopped and production is halted.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Screw air compressor SC-LT-51230 (37 kW, compressor room bay 1) has stopped. Production at Lotus Textile Factory has stopped as a result. The customer asks for someone to be sent quickly."
+}

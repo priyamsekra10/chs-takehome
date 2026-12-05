@@ -1,0 +1,28 @@
+{
+ "language": "en",
+ "message_en": "Reception split AC is dripping water inside, the floor is wet. Not near any sockets.",
+ "caller_name": "Dr. Sara Haddad",
+ "company": "Harbourview Dental Clinic",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "SPL-HD-4411",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "dripping water inside",
+  "floor is wet"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P4",
+ "urgency_reason": "Water leak from split AC indoors; unit not reported down, customer says the leak is not near any sockets.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "The reception split AC (SPL-HD-4411) at Harbourview Dental Clinic is dripping water inside and the floor is wet. The customer says the leak is not near any sockets."
+}

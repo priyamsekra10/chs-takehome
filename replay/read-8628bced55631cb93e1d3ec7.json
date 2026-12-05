@@ -1,0 +1,30 @@
+{
+ "language": "en",
+ "message_en": "I am Joseph, the night guard at the Meridian warehouse. Unit CR-MD-6603 is beeping loudly and showing HP alarm.",
+ "caller_name": "Joseph",
+ "company": null,
+ "site": "Meridian warehouse",
+ "serial_in_text": "CR-MD-6603",
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Beeping loudly",
+  "Showing HP alarm"
+ ],
+ "error_codes": [
+  "HP"
+ ],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "Active HP alarm on unit CR-MD-6603 at a warehouse, reported at night by the guard. The customer has not said whether the unit has stopped or is holding temperature.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Joseph, the night guard at the Meridian warehouse, reports that unit CR-MD-6603 is beeping loudly and showing an HP alarm. The sender's number is unverified and there are no machines on record to match the unit against."
+}

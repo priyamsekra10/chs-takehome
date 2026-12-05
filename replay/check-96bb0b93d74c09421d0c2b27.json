@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message (in Hinglish) says the request was logged as ticket TCK-30015 and that the service team will contact the customer to confirm. Logging a ticket and a future confirmation call do not state or imply a technician visit time, so promises_time is false. It quotes no price and makes no free, warranty or contract claim, and it gives no equipment instructions."
+}

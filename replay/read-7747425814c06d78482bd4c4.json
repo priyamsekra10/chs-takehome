@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "Sorry, that photo is of the other unit. The problem is cold room 1.",
+ "caller_name": "Ravi Demo",
+ "company": "Meridian Logistics FZE",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "CR-MD-6602",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": "yes",
+ "symptoms": [
+  "Cold room 1 warming up, showing +10 C"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Chilled cold room 1 is warming up (+10 C against a +2 to +5 C setpoint), so stored stock is at risk.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Cold room 1 (chilled, +2 to +5 C) at Meridian Logistics is warming up and was showing +10 C. The customer confirmed the fault is on cold room 1 and said a photo they sent shows the other unit, not the faulty one."
+}

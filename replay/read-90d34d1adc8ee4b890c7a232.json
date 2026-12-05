@@ -1,0 +1,30 @@
+{
+ "language": "ur",
+ "message_en": "Our air compressor has stopped and an alarm is showing on the screen. Production is stopped. Can you send an engineer by 3 pm today?",
+ "caller_name": "Imran Demo",
+ "company": "Lotus Textile Factory",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": "SC-LT-51231",
+ "photo_notes_en": "AirForge SC55 controller, S/N SC-LT-51231, Alarm A12: High discharge temp, discharge temp 118 C, load 0%, status: tripped.",
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Air compressor stopped",
+  "Alarm showing on screen"
+ ],
+ "error_codes": [
+  "A12"
+ ],
+ "equipment_down": true,
+ "business_impact": "Production stopped",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "Production compressor stopped with alarm; production halted.",
+ "requested_time": "by 3pm today",
+ "enquiry_en": null,
+ "summary_en": "Customer reports their air compressor has stopped with an alarm on the screen, and production is halted. Photo shows controller S/N SC-LT-51231 tripped on alarm A12 High Discharge Temp (118 C, load 0%). Customer asks for an engineer by 3pm today."
+}

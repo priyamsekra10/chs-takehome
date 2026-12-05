@@ -1,0 +1,28 @@
+{
+ "language": "hi",
+ "message_en": "Hello, this is Ravi speaking from Meridian Logistics. At our Jebel Ali warehouse, the cold room compressor has been repeatedly shutting off since last night and the temperature inside keeps rising; the goods could spoil. Please send someone quickly.",
+ "caller_name": "Ravi Demo",
+ "company": "Meridian Logistics FZE",
+ "site": "Jebel Ali warehouse",
+ "serial_in_text": null,
+ "serial_in_photo": "CR-MD-6603",
+ "photo_notes_en": "Nameplate: Frostline FL-CU 7.5 cold-room condensing unit, S/N CR-MD-6603, R404A 6.2 kg, 400V/3Ph/50Hz, Mfd 2023-05.",
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Cold room compressor repeatedly shutting off since last night",
+  "Temperature inside cold room rising"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Stored goods could spoil as cold room temperature rises.",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Cold room warming with stock at risk of spoiling.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "At Meridian Logistics' Jebel Ali warehouse, a cold room compressor has been repeatedly shutting off since last night and the room temperature keeps rising, putting stock at risk. The customer did not say which cold room in words; the attached nameplate photo shows CR-MD-6603 (Cold room 2, frozen). Customer asks for someone to be sent quickly."
+}

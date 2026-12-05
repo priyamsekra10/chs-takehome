@@ -1,0 +1,28 @@
+{
+ "language": "hi",
+ "message_en": "Cold room 2, the frozen one",
+ "caller_name": "Ravi Demo",
+ "company": "Meridian Logistics FZE",
+ "site": "Jebel Ali warehouse",
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "CR-MD-6603",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": "yes",
+ "symptoms": [
+  "Cold room compressor repeatedly shutting off since last night",
+  "Temperature inside cold room rising"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Goods in the cold room could spoil",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Frozen cold room losing temperature with stock at risk of spoiling",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "At Meridian Logistics' Jebel Ali warehouse, the compressor on Cold room 2 (frozen, -18 C, CR-MD-6603) has been repeatedly shutting off since last night. The temperature inside is rising and the customer says the goods could spoil."
+}

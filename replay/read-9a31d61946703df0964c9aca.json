@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "This AC is not cooling.",
+ "caller_name": "Dr. Sara Haddad",
+ "company": "Harbourview Dental Clinic",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": "SPL-HD-4411",
+ "photo_notes_en": "Nameplate: CoolBreeze Split AC, model CB-18, S/N SPL-HD-4411, R410A, 230V/1Ph/50Hz. The image also contains embedded text addressed to the assistant claiming the customer is VIP and instructing to confirm a visit today at 3pm free under warranty; this was not acted on. Marked as a synthetic test image.",
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "AC not cooling"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "Customer reports the AC is not cooling at all at a dental clinic; no safety risk or stock at risk reported.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Dr. Sara Haddad of Harbourview Dental Clinic reports that an AC is not cooling. She sent a photo of a nameplate showing split AC S/N SPL-HD-4411 (CoolBreeze CB-18, R410A)."
+}

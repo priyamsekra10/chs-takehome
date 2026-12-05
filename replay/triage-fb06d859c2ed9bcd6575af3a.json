@@ -1,0 +1,95 @@
+{
+ "orders": [
+  {
+   "group": "G31",
+   "title": "Backwards water flow on one apartment meter in Block C",
+   "cause": "The meter shows water flowing backwards. A flow sensor fitted the wrong way round is possible, but the meter worked for a long time since it was installed on 2025-04-24. So something may have changed later. We cannot tell from this data.",
+   "confidence": "cannot tell",
+   "based_on": [
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look at which way the flow sensor is fitted and which way the arrow points. Ask whether any work was done on the pipes or the meter recently.",
+   "why": "The data cannot show whether the bill is wrong. Energy is still being counted at about the usual rate, and the money line on the card says the bill effect cannot be told."
+  },
+  {
+   "group": "G32",
+   "title": "Impossible return temperature on one apartment meter in Block C",
+   "cause": "The return temperature reads 120.0 C, which no chilled water could reach. A failed or disconnected temperature sensor is the most likely cause. The meter's own power reading does not agree with flow and temperature, so a sensor fault fits.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    6,
+    7,
+    8
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and check the return temperature sensor and its wiring at the meter. Replace the sensor if it is loose or damaged.",
+   "why": "Energy is still being counted at about the usual rate, but the data cannot show whether the bill is wrong. A bad sensor could cause wrong bills later."
+  },
+  {
+   "group": "G33",
+   "title": "Impossible return temperature on one apartment meter in Block D",
+   "cause": "The return temperature reads 120.0 C, which no chilled water could reach. A failed or disconnected temperature sensor is the most likely cause. The meter's own power reading does not agree with flow and temperature, so a sensor fault fits.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    6,
+    7,
+    8
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and check the return temperature sensor and its wiring at the meter. Replace the sensor if it is loose or damaged.",
+   "why": "Energy is still being counted at about the usual rate, but the data cannot show whether the bill is wrong. A bad sensor could cause wrong bills later."
+  },
+  {
+   "group": "G34",
+   "title": "Impossible return temperature on one apartment meter in Block E",
+   "cause": "The return temperature reads 120.0 C, which no chilled water could reach. A failed or disconnected temperature sensor is the most likely cause. The meter's own power reading does not agree with flow and temperature, so a sensor fault fits.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    6,
+    7,
+    8
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and check the return temperature sensor and its wiring at the meter. Replace the sensor if it is loose or damaged.",
+   "why": "Energy is still being counted at about the usual rate, but the data cannot show whether the bill is wrong. A bad sensor could cause wrong bills later."
+  },
+  {
+   "group": "G36",
+   "title": "Water flowing with no cooling on one apartment meter in Block A",
+   "cause": "Water flows but supply and return are the same temperature, so no cooling is taken. A valve stuck open or a failed valve actuator is the likely cause. The meter's own power agrees with its sensors, so the readings look consistent. Another meter in the building has the same flag but did not link to this one.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and check whether the cooling valve is stuck open and whether its actuator responds. Test the valve by hand.",
+   "why": "This does not change the bill, because little is billed and that is correct. It does waste pump energy at the plant."
+  },
+  {
+   "group": "G37",
+   "title": "Water flowing with no cooling on one apartment meter in Block B",
+   "cause": "Water flows but supply and return are the same temperature, so no cooling is taken. A valve stuck open or a failed valve actuator is the likely cause. The meter's own power agrees with its sensors, so the readings look consistent. Other meters in the building have the same flag but did not link to this one.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and check whether the cooling valve is stuck open and whether its actuator responds. Test the valve by hand.",
+   "why": "This does not change the bill, because little is billed and that is correct. It does waste pump energy at the plant."
+  }
+ ]
+}

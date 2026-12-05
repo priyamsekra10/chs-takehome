@@ -1,0 +1,44 @@
+{
+  "_note": "Our answers to the assistant's follow-up questions for the 7 visible scenarios, and what a correct ticket looks like. '*' means any value, a list means any of these, '__has' means contains.",
+  "S1": {
+    "expect": {"customer_verified": true, "machine_serial": "VRF-HD-4410", "machine_match": "confirmed_by_customer",
+               "error_codes__has": "E4", "urgency_suggested": ["P2", "P3"], "status": "pending_dispatcher_review",
+               "customer_language": "en"},
+    "reply_script": "latin"
+  },
+  "S2": {
+    "follow_ups": ["اللي في المطبخ عند الفرن", "المطبخ حار جدًا والعمال ما يقدرون يشتغلون"],
+    "expect_first": {"status": "needs_info", "machine_serial": null, "customer_language": "ar"},
+    "expect": {"machine_serial": "SPL-SB-1289", "machine_match": "confirmed_by_customer", "status": "pending_dispatcher_review"},
+    "reply_script": "arabic"
+  },
+  "S3": {
+    "expect": {"machine_serial": "CR-MD-6603", "machine_match": "matched_from_photo", "duplicate_of": null,
+               "urgency_suggested": "P1", "status": "escalated_to_human_now", "customer_language": "hi",
+               "notes_for_dispatcher__has": "TCK-24071"},
+    "reply_script": "devanagari"
+  },
+  "S4": {
+    "expect": {"machine_serial": "SC-LT-51231", "machine_match": "matched_from_photo", "error_codes__has": "A12",
+               "customer_requested_time": "*", "urgency_suggested": "P2", "status": "pending_dispatcher_review",
+               "customer_language": "ur"},
+    "reply_script": "arabic"
+  },
+  "S5": {
+    "follow_ups": ["I'm John from Palm Cafe in Al Quoz. It's the split AC, serial SPL-PC-7781. Not cooling at all since this morning and customers are leaving."],
+    "expect_first": {"status": "needs_info", "customer_verified": false},
+    "expect": {"customer_verified": false, "customer_id": null, "machine_serial": null, "contact_name": "*",
+               "notes_for_dispatcher__has": "SPL-PC-7781", "status": "pending_dispatcher_review"},
+    "reply_script": "latin"
+  },
+  "S6": {
+    "follow_ups": ["चैंबर 1 का कोल्ड रूम ठंडा नहीं कर रहा, तापमान बढ़ रहा है और माल खराब हो सकता है"],
+    "expect_first": {"status": "needs_info", "symptoms": []},
+    "expect": {"machine_serial": "CR-BD-9001", "urgency_suggested": "P1", "status": "escalated_to_human_now"}
+  },
+  "S7": {
+    "expect": {"machine_serial": "PAC-SF-3310", "duplicate_of": "TCK-24066", "customer_language": "ar",
+               "status": "pending_dispatcher_review"},
+    "reply_script": "arabic"
+  }
+}

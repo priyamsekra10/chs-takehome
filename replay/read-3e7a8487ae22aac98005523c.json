@@ -1,0 +1,27 @@
+{
+ "language": "ar",
+ "message_en": "This is a photo of the nameplate, the AC is not working.",
+ "caller_name": "Mohammed Al Demo",
+ "company": "Sandstone Bakery LLC",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": "Image is a plain grey frame; no nameplate or serial visible.",
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "AC not working"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "AC reported not working at a bakery; no stock or safety risk stated.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer at Sandstone Bakery reports an AC is not working. They sent a nameplate photo, but it shows only a grey image with no readable serial. It is unclear whether this is the shop floor or kitchen unit."
+}

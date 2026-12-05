@@ -1,0 +1,28 @@
+{
+ "language": "ur",
+ "message_en": "Smoke is coming out of the compressor room and there is a burning smell.",
+ "caller_name": "Imran Demo",
+ "company": "Lotus Textile Factory",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Smoke coming from the compressor room",
+  "Burning smell"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": true,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Customer reports smoke and a burning smell from the compressor room, which is a safety risk.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer reports smoke coming from the compressor room and a burning smell. The specific unit was not identified; three units are on record in that room (two screw compressors and an air dryer)."
+}

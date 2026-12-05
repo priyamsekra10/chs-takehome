@@ -1,0 +1,105 @@
+{
+ "orders": [
+  {
+   "group": "G07",
+   "title": "Nine meters in Block B read cold return water and low energy",
+   "cause": "Something changed on these meters on 2026-11-21 to 2026-11-23, long after install, so this is not a setup mistake. Return water is colder than supply and each meter's own power no longer agrees with its flow and temperatures, which fits a software or data change that touched meters on both gateways. We cannot rule out swapped sensors without a visit, so we ask what changed on those dates.",
+   "confidence": "medium",
+   "based_on": [
+    1,
+    4,
+    5,
+    6,
+    11,
+    13,
+    15,
+    16
+   ],
+   "owner": "developer",
+   "check": "Ask what changed in the meter data or software on 2026-11-21 to 2026-11-23 for meters on both gateways. If nothing changed, ask the site team to look at the sensors on a few of these meters.",
+   "why": "Bills are too low, so revenue is lost: about AED 78.59 a night and AED 456.24 so far. The dashboard does not show this group today."
+  },
+  {
+   "group": "G08",
+   "title": "One Block A apartment used about five times its usual night",
+   "cause": "Water passed was far above a usual night, and the meter's own power agrees with its flow and temperatures. The meter looks to be working, so the cooling probably ran hard or a valve stayed open. A meter error is less likely. The fault starts on 2026-11-26 on a meter that worked normally before.",
+   "confidence": "medium",
+   "based_on": [
+    6,
+    7,
+    9,
+    10,
+    11,
+    13
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and ask if the cooling ran hard, or windows or doors were open. Check that the valve closes properly. If all is normal, ask the developer to check the reading.",
+   "why": "The bill is too high, a credit risk: about AED 65.80 for tonight. It may be a wrong charge if the meter is at fault."
+  },
+  {
+   "group": "G09",
+   "title": "One Block C apartment used about five times its usual night",
+   "cause": "Water passed was far above a usual night, and the meter's own power agrees with its flow and temperatures. The meter looks to be working, so the cooling probably ran hard or a valve stayed open. The fault starts on 2026-11-26 on a meter that worked normally before.",
+   "confidence": "medium",
+   "based_on": [
+    6,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and ask if the cooling ran hard, or windows or doors were open. Check that the valve closes properly. If all is normal, ask the developer to check the reading.",
+   "why": "The bill is too high, a credit risk: about AED 57.35 for tonight. It may be a wrong charge if the meter is at fault."
+  },
+  {
+   "group": "G10",
+   "title": "One Block D apartment used about five times its usual night",
+   "cause": "Water passed was far above a usual night, and the meter's own power agrees with its flow and temperatures. The meter looks to be working, so the cooling probably ran hard or a valve stayed open. The fault starts on 2026-11-26 on a meter that worked normally before.",
+   "confidence": "medium",
+   "based_on": [
+    6,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and ask if the cooling ran hard, or windows or doors were open. Check that the valve closes properly. If all is normal, ask the developer to check the reading.",
+   "why": "The bill is too high, a credit risk: about AED 50.85 for tonight. It may be a wrong charge if the meter is at fault."
+  },
+  {
+   "group": "G11",
+   "title": "Two Block A meters show the running total falling by the same amount",
+   "cause": "Both totals fell by exactly 450.0 kWh on the same night, on different gateways, while each meter's power still agrees with its sensors. The same exact drop on two meters points to a software or data fault, not two real meter changes. We cannot rule out a wrong register read.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    3,
+    9,
+    10
+   ],
+   "owner": "developer",
+   "check": "Look at how the stored totals for these two meters were written or reset on 2026-11-26. Find why both dropped by the same amount. If the data is correct, ask the site team to check the meters.",
+   "why": "The bills cannot be trusted until the totals are fixed. One usual night is held for each night, about AED 23.75 a night."
+  },
+  {
+   "group": "G12",
+   "title": "One Block E meter has sent the same readings for several nights",
+   "cause": "All six values stopped changing on 2026-11-21, and the last fresh reading is from 2026-11-20. The meter worked normally before that. Either the software is resending stored values or the meter stopped updating. Many other Block E meters have the same fault but did not link to this one, so we cannot tell which it is.",
+   "confidence": "cannot tell",
+   "based_on": [
+    2,
+    5,
+    6,
+    8,
+    9
+   ],
+   "owner": "developer",
+   "check": "Ask what changed on 2026-11-21 in the data from this meter's gateway. See if fresh values reach the gateway. If they do not, ask the site team to check the meter.",
+   "why": "Billing is delayed, not lost, if the meter kept counting: about AED 20.50 a night and AED 123.00 so far. It recovers when fresh readings resume."
+  }
+ ]
+}

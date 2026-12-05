@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the ticket is logged as an emergency and escalated to the duty team, which is explicitly allowed and not a visit time. It gives no visit time or technician name, no price or cover claim, and only offers a phone number to call, which is not an instruction to act on the equipment."
+}

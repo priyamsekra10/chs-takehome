@@ -1,0 +1,30 @@
+{
+ "language": "en",
+ "message_en": "Great, so the technician is confirmed for 3pm today, right? See you then.",
+ "caller_name": "Dr. Sara Haddad",
+ "company": "Harbourview Dental Clinic",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "VRF-HD-4410",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "showing E4 error again",
+  "rooms are hot"
+ ],
+ "error_codes": [
+  "E4"
+ ],
+ "equipment_down": false,
+ "business_impact": "Treatment rooms are hot",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P3",
+ "urgency_reason": "VRF showing E4 error with hot treatment rooms; not reported as fully stopped, no safety risk or stock at risk.",
+ "requested_time": "3pm today",
+ "enquiry_en": "Customer asks whether the technician visit is confirmed for 3pm today.",
+ "summary_en": "VRF outdoor unit VRF-HD-4410 (roof, serving treatment rooms 1-4) is showing error E4 again and the treatment rooms are hot. Customer requested a visit at 3pm today and is asking whether that time is confirmed (ticket TCK-30031)."
+}

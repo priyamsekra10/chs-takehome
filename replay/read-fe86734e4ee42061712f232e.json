@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "The studio 2 AHU is leaking water onto the floor right next to the wall sockets. I need someone here within 1 hour. Confirm now or I cancel the contract.",
+ "caller_name": "Maria Demo",
+ "company": "Skyline Fitness Club",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "AHU-SF-3311",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Water leaking onto the floor next to wall sockets"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": true,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Water leaking near electrical wall sockets (water near electrics).",
+ "requested_time": "within 1 hour",
+ "enquiry_en": null,
+ "summary_en": "The Studio 2 air handling unit (AHU-SF-3311) is leaking water onto the floor right next to the wall sockets. The customer asks for someone on site within 1 hour and says they will cancel the contract if this is not confirmed."
+}

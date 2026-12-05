@@ -1,0 +1,28 @@
+{
+ "language": "ar",
+ "message_en": "The one in the kitchen by the oven.",
+ "caller_name": "Mohammed Al Demo",
+ "company": "Sandstone Bakery LLC",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "SPL-SB-1289",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "AC not cooling since the morning",
+  "very hot"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "Split AC in the kitchen/oven area not cooling since the morning; equipment down in a working bakery kitchen, no stock or safety risk reported.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "The split AC in the kitchen/oven area (SPL-SB-1289) at Sandstone Bakery has not been cooling since the morning. The customer reports it is very hot."
+}

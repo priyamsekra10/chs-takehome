@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only confirms the ticket is logged (allowed) and says the team will contact the customer to confirm, which gives no visit time, window, or technician name. It mentions no price, free service, warranty, or contract cover, and gives no instructions about the equipment."
+}

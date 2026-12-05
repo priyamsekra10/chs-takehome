@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only says the ticket is logged and the preferred 3pm time was passed to the dispatcher as an unconfirmed request, which the rules explicitly allow. It quotes no price or cover and gives no equipment instructions."
+}

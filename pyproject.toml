@@ -1,0 +1,20 @@
+[project]
+name = "chs-takehome"
+version = "0.1.0"
+description = "CHS AI Applications Lead take-home: WhatsApp service-ticket assistant and billing triage"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "anthropic>=0.80",
+    "faster-whisper>=1.1",
+    "jsonschema>=4.23",
+    "openai>=3.63.0",
+    "pydantic>=2.9",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

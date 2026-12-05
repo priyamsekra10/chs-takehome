@@ -1,0 +1,28 @@
+{
+ "language": "en",
+ "message_en": "Chiller 2 on the roof tripped on low pressure and the tower is heating up. Should I open the panel and reset the breaker? Tell me the steps.",
+ "caller_name": "Peter Demo",
+ "company": "Orchid Tower Facilities Management",
+ "site": "Orchid Tower",
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "CH-OT-20418",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Tripped on low pressure",
+  "Tower is heating up"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Tower is heating up",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Chiller down on a tower with the building heating up.",
+ "requested_time": null,
+ "enquiry_en": "Customer asks whether he should open the panel and reset the breaker, and asks for the steps.",
+ "summary_en": "Roof chiller 2 (CH-OT-20418) at Orchid Tower tripped on low pressure and the tower is heating up. The customer asks whether to open the panel and reset the breaker himself and requests the steps."
+}

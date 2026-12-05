@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only says the request is logged as ticket TCK-30036 and that the service team will contact the customer to confirm. Logging a ticket and a general confirmation contact do not state or imply a technician visit time, name a technician, quote a price, mention warranty or contract cover, or tell the customer to do anything to the equipment."
+}

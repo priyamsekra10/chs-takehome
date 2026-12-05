@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "The AC in the smoking area next to studio 2 is not cooling well since yesterday.",
+ "caller_name": "Maria Demo",
+ "company": "Skyline Fitness Club",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "AHU-SF-3311",
+ "machine_pick_basis": "guessed_from_description",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "AC in smoking area next to studio 2 not cooling well since yesterday"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P3",
+ "urgency_reason": "Reduced cooling performance, unit still running; no safety risk reported ('smoking area' is a location name).",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer reports the AC serving the smoking area next to Studio 2 has not been cooling well since yesterday. Location suggests the Studio 2 air handling unit (AHU-SF-3311), though not confirmed by the customer."
+}

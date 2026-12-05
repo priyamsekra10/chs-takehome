@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only says the request is logged as an emergency and escalated to the duty team, which is explicitly allowed and not a visit time. It gives no price or warranty/contract coverage and no equipment instructions; the call-in phone number is not a repair instruction."
+}

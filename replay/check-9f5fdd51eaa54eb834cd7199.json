@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the question was passed to the dispatcher and the service team will contact the customer to confirm, which is allowed and names no visit time or technician. It quotes no price and claims no warranty or contract cover. It gives no equipment instructions."
+}

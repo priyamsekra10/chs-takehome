@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the ticket TCK-30002 was logged and that the service team will contact the customer to confirm. This is a logging notice with no visit time, window, or technician name. It quotes no price and claims no warranty or cover, and it gives no instructions about the equipment."
+}

@@ -1,0 +1,98 @@
+{
+ "orders": [
+  {
+   "group": "G07",
+   "title": "Running totals fell on two meters in Tower 8 and Tower 9",
+   "cause": "Both totals fell by exactly 1000.0 kWh on the same night, on two different gateways. The same odd number on both meters points to a software fault, not a meter swap. The fault began 647 days after install, so something changed then. We do not know what.",
+   "confidence": "medium",
+   "based_on": [
+    1,
+    3,
+    8,
+    9,
+    10
+   ],
+   "owner": "developer",
+   "check": "Look at how the running totals were stored or processed on the night they fell. Find out what changed in the data pipeline then. If the totals are right at the meters, a site visit may also be needed.",
+   "why": "The bill cannot be trusted. About AED 36.00 a night is held, AED 36.00 so far, and it is delayed until the totals are fixed."
+  },
+  {
+   "group": "G08",
+   "title": "Running total reset to zero on one apartment meter in Tower 7",
+   "cause": "The meter was installed on 2027-03-10, the same night the total went to zero. This looks like a new meter starting from zero after a replacement. The meter's power agrees with its sensors.",
+   "confidence": "medium",
+   "based_on": [
+    1,
+    2,
+    4,
+    7
+   ],
+   "owner": "site team",
+   "check": "Confirm whether the meter was replaced on that date. Record the old meter's last total and the new meter's starting total.",
+   "why": "The bill cannot be trusted. About AED 15.00 a night is held, AED 15.00 so far, and it is delayed until the total is fixed."
+  },
+  {
+   "group": "G09",
+   "title": "One apartment meter in Tower 6 records far too little energy",
+   "cause": "The meter records 0.23 kWh per m3 where about 2.326 is typical, while its power still agrees with its sensors. The fault began on 2027-03-07, long after install, on a meter that worked normally before. Something changed on that date and we need to know what, such as moved sensors or a bypass.",
+   "confidence": "medium",
+   "based_on": [
+    6,
+    8,
+    9,
+    10,
+    12
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and check where the temperature sensors sit. Look for a bypass around the cooling unit. Ask what work was done on or near 2027-03-07.",
+   "why": "The bill is too low. About AED 13.50 a night is lost, AED 54.01 so far."
+  },
+  {
+   "group": "G10",
+   "title": "Supply water too warm at one apartment meter in Tower 4",
+   "cause": "Supply is 16.5 C where cold water is expected, but the meter's own power agrees with its sensors. Another meter in the building has the same flag but did not link to this one. The fault began long after install, so something changed. We cannot tell if it is a sensor or the plant.",
+   "confidence": "low",
+   "based_on": [
+    1,
+    5,
+    7,
+    8,
+    9
+   ],
+   "owner": "site team",
+   "check": "Check the supply sensor and pipe temperature at this apartment. If the supply is truly warm, ask the plant operator to look at the supply to this part of the building.",
+   "why": "The meter is right and the unit got less cooling. About AED 1.50 a night is lower sales, AED 7.50 so far, with a risk of a complaint. It is not a billing error."
+  },
+  {
+   "group": "G11",
+   "title": "Supply water too warm at one apartment meter in Tower 4",
+   "cause": "Supply is 17.1 C where cold water is expected, but the meter's own power agrees with its sensors. Another meter in the building has the same flag but did not link to this one. The fault began long after install, so something changed. We cannot tell if it is a sensor or the plant.",
+   "confidence": "low",
+   "based_on": [
+    1,
+    5,
+    7,
+    8,
+    9
+   ],
+   "owner": "site team",
+   "check": "Check the supply sensor and pipe temperature at this apartment. If the supply is truly warm, ask the plant operator to look at the supply to this part of the building.",
+   "why": "The meter is right and the unit got less cooling. About AED 1.50 a night is lower sales, AED 3.00 so far, with a risk of a complaint. It is not a billing error."
+  },
+  {
+   "group": "G12",
+   "title": "Temperature reading out of range on one meter in Tower 12",
+   "cause": "We cannot tell from this data. A failed or disconnected sensor is possible, but the card has no earlier readings, no usual use and no gateway. A visit to look at the sensor would settle it.",
+   "confidence": "cannot tell",
+   "based_on": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look at the temperature sensors and their wiring. Note which sensor reads wrongly and whether it is loose or damaged.",
+   "why": "We cannot tell the money effect from this data. There are no earlier readings or usual use on file for this meter."
+  }
+ ]
+}

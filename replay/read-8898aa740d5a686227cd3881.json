@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "The chamber 1 unit will not restart after cleaning. The chamber is empty, no stock inside, so it is not urgent. Any day this week is fine.",
+ "caller_name": "Suresh Demo",
+ "company": "Blue Dune Cold Storage",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "CR-BD-9001",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Unit will not restart after cleaning"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "None reported; chamber is empty with no stock inside",
+ "safety_risk": false,
+ "customer_says_not_urgent": true,
+ "urgency": "P3",
+ "urgency_reason": "Unit is down but the customer says the chamber is empty with no stock at risk and it is not urgent.",
+ "requested_time": "Any day this week",
+ "enquiry_en": null,
+ "summary_en": "The Chamber 1 cold-room condensing unit will not restart after cleaning. The chamber is empty with no stock inside, and the customer says it is not urgent. A visit any day this week is acceptable."
+}

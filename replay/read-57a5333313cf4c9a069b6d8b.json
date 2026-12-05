@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "The AHU on level 12 is vibrating badly. Is this covered under our AMC or will you charge us? How much is a call-out?",
+ "caller_name": "Peter Demo",
+ "company": "Orchid Tower Facilities Management",
+ "site": "Orchid Tower",
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "AHU-OT-0092",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "vibrating badly"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P4",
+ "urgency_reason": "Vibration fault reported; unit still running, no safety risk or loss of cooling mentioned.",
+ "requested_time": null,
+ "enquiry_en": "Is this covered under our AMC or will you charge us? How much is a call-out?",
+ "summary_en": "The Level 12 AHU (AHU-OT-0092) at Orchid Tower is vibrating badly. The customer asks whether the repair is covered under their AMC and what a call-out costs."
+}

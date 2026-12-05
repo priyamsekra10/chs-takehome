@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only confirms the ticket is logged and that the service team will contact the customer to confirm, which is a logged/passed-on status rather than a visit time or technician commitment. It mentions no price or cover and gives no equipment instructions."
+}

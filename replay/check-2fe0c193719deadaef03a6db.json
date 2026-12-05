@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only thanks the customer and asks for the fault description, any error code, and how the issue affects their work. It gives no visit time or technician, no price or cover statement, and no instructions to act on the equipment."
+}

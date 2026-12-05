@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the request is logged and escalated to the duty team, which the rules explicitly allow as not being a visit time. It gives no price, warranty or contract coverage. It asks the customer to confirm the unit and gives an emergency phone number, but tells them to do nothing to the equipment."
+}

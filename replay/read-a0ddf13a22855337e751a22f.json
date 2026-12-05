@@ -1,0 +1,28 @@
+{
+ "language": "hi",
+ "message_en": "Hello, this is Ravi speaking from Meridian Logistics. At our Jebel Ali warehouse, the cold room compressor has been repeatedly shutting off since last night and the temperature inside keeps rising; the goods could spoil. Please send someone quickly.",
+ "caller_name": "Ravi",
+ "company": "Meridian Logistics FZE",
+ "site": "Jebel Ali warehouse",
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Cold room compressor repeatedly shutting off since last night",
+  "Temperature inside cold room rising"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Stored goods may spoil",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Cold room temperature rising with stock at risk of spoiling.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "At the Jebel Ali warehouse, a cold room compressor has been repeatedly shutting off since last night and the cold room temperature keeps rising. The customer says goods may spoil and asks for someone to be sent quickly. The customer did not say which cold room (1 or 2) is affected."
+}

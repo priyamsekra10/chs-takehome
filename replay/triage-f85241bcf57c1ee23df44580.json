@@ -1,0 +1,50 @@
+{
+ "orders": [
+  {
+   "group": "G38",
+   "title": "Six apartment meters in Block C show water flowing with no cooling",
+   "cause": "Water is passing through each apartment's cooling unit but taking almost no heat, which fits a valve stuck open or a failed valve motor. The meters' own power agrees with flow and temperature on all 6, so the meters look correct. The meters sit on 3 different gateways and floors, and no shared cause was found, so these look like separate valve faults.",
+   "confidence": "medium",
+   "based_on": [
+    1,
+    2,
+    3,
+    8,
+    9
+   ],
+   "owner": "site team",
+   "check": "Visit each apartment and look at the cooling valve and its motor. Check whether the valve closes when the thermostat is satisfied. These are separate meters listed together so one visit can cover them.",
+   "why": "No effect on the bill, because little cooling is taken and little is billed, which is correct. The flow does waste pump energy at the plant.}"
+  },
+  {
+   "group": "G39",
+   "title": "One apartment meter in Block D shows water flowing with no cooling",
+   "cause": "Water flows but takes almost no heat, which fits a valve stuck open or a failed valve motor. The meter's own power agrees with flow and temperature, so the meter itself looks correct. This is the only meter with this flag on the card, which points to one apartment.",
+   "confidence": "medium",
+   "based_on": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look at the cooling valve and its motor. Check whether the valve closes when the thermostat is satisfied.",
+   "why": "No effect on the bill, because little cooling is taken and little is billed, which is correct. The flow does waste pump energy at the plant."
+  },
+  {
+   "group": "G40",
+   "title": "One apartment meter in Block E shows water flowing with no cooling",
+   "cause": "Water flows but takes almost no heat, which fits a valve stuck open or a failed valve motor. The meter's own power agrees with flow and temperature, so the meter itself looks correct. Only one meter is affected, which points to one apartment.",
+   "confidence": "medium",
+   "based_on": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look at the cooling valve and its motor. Check whether the valve closes when the thermostat is satisfied.",
+   "why": "No effect on the bill, because little cooling is taken and little is billed, which is correct. The flow does waste pump energy at the plant."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "language": "hi",
+ "message_en": "The Chamber 1 cold room is not cooling, the temperature is rising and the goods could spoil.",
+ "caller_name": "Suresh Demo",
+ "company": "Blue Dune Cold Storage",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "CR-BD-9001",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Cold room not cooling",
+  "Temperature rising"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Stored goods could spoil",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Cold room not cooling with temperature rising; stock at risk of spoiling.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "The Chamber 1 cold room at Blue Dune Cold Storage is not cooling and its temperature is rising. The customer says the stored goods could spoil."
+}

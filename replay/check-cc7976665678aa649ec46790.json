@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the complaint was logged as an emergency under ticket TCK-30006 and passed to the duty team, which is allowed and is not a visit time. It gives no time window, no technician name, no price or warranty/contract mention, and only tells the customer to call the emergency line, which is not an equipment instruction."
+}

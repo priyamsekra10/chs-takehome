@@ -1,0 +1,108 @@
+{
+ "orders": [
+  {
+   "group": "G01",
+   "title": "Readings frozen on 18 meters across Tower 1, Tower 2 and Tower 3",
+   "cause": "All 18 meters stopped changing on 2027-03-08, on three gateways in three buildings. Gateways in different buildings share only the software behind them, so a software fault is the most likely cause.",
+   "confidence": "high",
+   "based_on": [
+    1,
+    2,
+    3,
+    8,
+    11,
+    12,
+    13
+   ],
+   "owner": "developer",
+   "check": "Check whether the software that collects and stores readings is resending old values since 2027-03-08. If the software is fine, the site team may need to visit the meters.",
+   "why": "Billing is delayed by about AED 252.00 a night, AED 756.00 so far. The money comes back when fresh readings resume, if the meters kept counting.}"
+  },
+  {
+   "group": "G02",
+   "title": "Return temperature of 120.0 C on one apartment meter in Tower 10",
+   "cause": "The return sensor is reading far too warm, and the meter's own power does not agree with flow and temperature difference. Something changed on 2027-03-07, and a failed or badly connected sensor is likely.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    3,
+    8,
+    12,
+    13
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and check the return sensor and its wiring. Compare it with a hand reading of the pipe temperature.",
+   "why": "The bill is too high by about AED 420.00 so far, which is a credit risk. The charge is likely wrong and should be held until the sensor is fixed."
+  },
+  {
+   "group": "G03",
+   "title": "Supply water too warm on 14 meters in Tower 5",
+   "cause": "The warm supply shows on 14 meters spread over 7 floors and 4 gateways, so no single sensor or gateway explains it. The meters' own power agrees with their sensors, so the readings look true and the chilled water is arriving too warm. This points to the plant.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    3,
+    5,
+    9,
+    10,
+    11
+   ],
+   "owner": "plant operator",
+   "check": "Check the temperature of the chilled water leaving the plant and entering Tower 5. If that is normal, the site team should check the supply sensors on a few apartments.",
+   "why": "The meters are right but the apartments got less cooling, so sales are lower by about AED 168.00 so far. This is not a billing error, but residents may complain."
+  },
+  {
+   "group": "G04",
+   "title": "Low energy and reversed temperatures on 6 meters in Tower 11",
+   "cause": "On 2027-03-09 something changed on meters that worked normally for 198 days after install. The return water reads colder than the supply on all 6 meters, which fits swapped sensors or a changed meter setting. We cannot say what changed, so please ask what work was done on or just before that date.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    4,
+    11,
+    13,
+    14,
+    15,
+    16
+   ],
+   "owner": "site team",
+   "check": "Ask what work or setting changes happened on these meters or their pipes on 2027-03-09. Check whether the supply and return sensors are swapped. The developer may be needed if a setting was changed in software.",
+   "why": "Bills are too low, with lost revenue of about AED 120.06 so far. The loss grows each night until it is fixed."
+  },
+  {
+   "group": "G05",
+   "title": "Very heavy use in one night on one Tower 13 apartment meter",
+   "cause": "Water passed was 64.5 m3 against a usual 12.9 m3, and the meter's power agrees with its sensors. No nights were missed, so the cooling really ran far harder or a valve stayed open. A meter error is less likely.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    6,
+    9,
+    10,
+    11,
+    13
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look for a stuck open valve, open doors or windows, or a very low thermostat. If all is normal, ask the developer to check the readings.",
+   "why": "The bill is about AED 60.00 higher than usual, which is a credit risk. If the use is real, the customer should be told before the bill arrives."
+  },
+  {
+   "group": "G06",
+   "title": "High energy for the water used on one Tower 13 apartment meter",
+   "cause": "Water passed was 12.9 m3, the same as a usual night, but energy was five times the usual. The temperature difference tonight looks normal and the meter's own power agrees with its sensors. We cannot tell from this data whether the energy total is wrong or something else is going on. Readings from the meter's counters over the last few nights would settle it.",
+   "confidence": "cannot tell",
+   "based_on": [
+    2,
+    6,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "owner": "developer",
+   "check": "Compare the stored running totals of energy and water for the last few nights with the meter display. Ask the site team to visit if the display does not match.",
+   "why": "The bill is about AED 60.00 higher than usual, which is a credit risk. If the energy total is wrong, the customer would be overcharged."
+  }
+ ]
+}

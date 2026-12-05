@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "Yes, the 55 kW one in bay 2",
+ "caller_name": "Imran Demo",
+ "company": "Lotus Textile Factory",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "SC-LT-51231",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": "yes",
+ "symptoms": [
+  "Compressor keeps tripping on high temperature"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Production line 2 is stopped",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "Production compressor tripping on high temperature with line 2 stopped; no safety risk reported.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "The 55 kW screw air compressor in compressor room bay 2 (SC-LT-51231) keeps tripping on high temperature. Production line 2 is stopped. The customer originally wrote serial SC-LT-51281 and then confirmed the 55 kW unit in bay 2."
+}

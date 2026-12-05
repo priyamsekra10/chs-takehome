@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "Here is the nameplate. The unit is leaking water. [photo attached, could not be opened]",
+ "caller_name": "Dr. Sara Haddad",
+ "company": "Harbourview Dental Clinic",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": "The photo could not be opened, so the nameplate could not be read.",
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Unit leaking water"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P3",
+ "urgency_reason": "Water leak reported. The unit is not reported down and no safety risk was mentioned. The customer did not say which unit is affected.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Dr. Sara Haddad of Harbourview Dental Clinic reports that a unit is leaking water. She sent a nameplate photo, but it could not be opened, and she has not said whether it is the roof VRF unit or the reception split AC."
+}

@@ -1,0 +1,28 @@
+{
+ "language": "en",
+ "message_en": "CR-MD-66O3 has a high temperature alarm and is not pulling down.",
+ "caller_name": "Ravi Demo",
+ "company": "Meridian Logistics FZE",
+ "site": null,
+ "serial_in_text": "CR-MD-66O3",
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "CR-MD-6603",
+ "machine_pick_basis": "guessed_from_description",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "High temperature alarm",
+  "Not pulling down temperature"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Cold-room unit not pulling down with a high temperature alarm; the frozen cold room is warming and stock may be at risk.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer reports a high temperature alarm on unit written as CR-MD-66O3, with letter O instead of zero, most likely CR-MD-6603, the Cold room 2 frozen -18 C condensing unit. The unit is not pulling down temperature."
+}

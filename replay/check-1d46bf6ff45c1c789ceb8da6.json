@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only tells the customer to switch off the device at the isolator if safe and keep people away, which is allowed. It says the ticket was logged as an emergency and sent to the duty team, which is not a visit time, and it names no technician. It gives no price, free or covered status, and no repair steps beyond isolating the device."
+}

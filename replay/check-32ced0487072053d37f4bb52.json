@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only confirms the ticket is logged, says the requested time was passed to the dispatcher as an unconfirmed request, states the desk's opening hours, and says the service team will contact the customer. It gives no technician visit time, names no technician, quotes no price or cover, and gives no equipment instructions beyond none."
+}

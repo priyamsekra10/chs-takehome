@@ -1,0 +1,28 @@
+{
+ "language": "ar",
+ "message_en": "Peace be upon you. I am from Skyline sports club (Nadi Skylan Riyadi). The AC unit in the gym hall makes a loud noise and stops cooling every few minutes. Please help.",
+ "caller_name": null,
+ "company": "Skyline sports club (transcribed as 'Nadi Skylan Riyadi')",
+ "site": "Gym hall",
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "AC unit in gym hall makes a loud noise",
+  "stops cooling every few minutes"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P3",
+ "urgency_reason": "Intermittent loss of cooling with loud noise; unit still runs between stops, no safety risk or stock at risk reported.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Caller from Skyline sports club reports the AC unit in the gym hall is making a loud noise and stops cooling every few minutes. No machines on record and the sender is unverified."
+}

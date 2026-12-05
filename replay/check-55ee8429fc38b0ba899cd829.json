@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the question was passed to the dispatcher and the ticket was logged and escalated, which the rules explicitly allow and which is not a visit time. It gives no price or warranty/contract coverage and no instructions to act on the equipment. It only provides an emergency phone number."
+}

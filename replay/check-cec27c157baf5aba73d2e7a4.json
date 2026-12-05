@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only says the customer's preferred time was passed to the dispatcher and is unconfirmed, which is explicitly allowed, and that the ticket is logged and the team will contact them to confirm. It gives no visit time, technician name, price, cover statement, or equipment instructions."
+}

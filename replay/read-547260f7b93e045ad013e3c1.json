@@ -1,0 +1,28 @@
+{
+ "language": "en",
+ "message_en": "I'm John from Palm Cafe in Al Quoz. It's the split AC, serial SPL-PC-7781. Not cooling at all since this morning and customers are leaving.",
+ "caller_name": "John",
+ "company": "Palm Cafe",
+ "site": "Al Quoz",
+ "serial_in_text": "SPL-PC-7781",
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "AC not working",
+  "Not cooling at all since this morning"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Customers are leaving the cafe",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "Split AC not cooling at all with business impact (customers leaving); no stock or life at risk reported.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "John from Palm Cafe, Al Quoz, reports the split AC (serial SPL-PC-7781) has not been cooling at all since this morning. Customers are leaving the cafe as a result, and he asks for someone to be sent as soon as possible."
+}

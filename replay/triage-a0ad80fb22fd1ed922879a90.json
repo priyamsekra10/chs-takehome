@@ -1,0 +1,99 @@
+{
+ "orders": [
+  {
+   "group": "G25",
+   "title": "Return colder than supply on one Block A apartment meter",
+   "cause": "Something changed on 2026-11-24 on a meter that had worked normally since install. The return water reads colder than the supply, and the meter's own power does not agree with its flow and temperatures. We cannot tell from this data if the sensors were swapped or a valve stayed open, so confidence is low.",
+   "confidence": "low",
+   "based_on": [
+    3,
+    8,
+    10,
+    12,
+    13
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and ask what changed on 2026-11-24, such as sensor work or a change to the cooling unit. Check that the supply and return sensors are on the right pipes and that the valve moves.",
+   "why": "The bill is too low, so revenue is being lost, about AED 5.37 a night and AED 16.12 so far. The flag is real money, not just a data issue."
+  },
+  {
+   "group": "G26",
+   "title": "Return colder than supply on one Block A apartment meter",
+   "cause": "Something changed on 2026-11-25 on a meter that worked normally for a long time after install. The return water reads colder than the supply and the meter's own power does not agree with flow and temperatures. It is not an install mistake, so we need to ask what changed on that date.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    6,
+    8,
+    10,
+    11
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and ask what changed on 2026-11-25. Check that the supply and return sensors are on the right pipes and that the meter is not in heating mode.",
+   "why": "The bill is too low, so revenue is being lost, about AED 5.11 a night and AED 10.21 so far."
+  },
+  {
+   "group": "G27",
+   "title": "Supply water too warm on one Block C apartment meter",
+   "cause": "Only one meter in the building has this flag, so a plant problem is unlikely. The meter's own power agrees with its sensors, so the meter is probably reading correctly and the apartment got less cooling. The readings do not give a start date, and we cannot tell if a sensor or the unit is at fault.",
+   "confidence": "low",
+   "based_on": [
+    2,
+    5,
+    8,
+    9,
+    10
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look at the cooling unit and its supply pipe temperature. If the supply is really warm, tell the plant operator to check the supply to that riser.",
+   "why": "The meter is right and the unit got less cooling, so this is not a billing error. It means lower sales, about AED 4.38 a night and AED 13.15 so far, and a risk of a complaint."
+  },
+  {
+   "group": "G28",
+   "title": "Impossible return temperature on two Block A apartment meters",
+   "cause": "Both meters show a return temperature of 120.0 C, which no meter could really see. A failed or disconnected sensor is likely. No shared cause was found, as they sit on different gateways and have different install dates. The readings do not give a start date.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    3,
+    4,
+    7,
+    9
+   ],
+   "owner": "site team",
+   "check": "Visit both apartments and check the return sensor wiring and connection on each meter. Replace any sensor that has failed.",
+   "why": "Energy is still counted at about the usual rate, so the data cannot show if the bill is wrong. The flag does not show a money loss yet, but the bill should be checked once the sensors are fixed."
+  },
+  {
+   "group": "G29",
+   "title": "Water flowing backwards on three Block A apartment meters",
+   "cause": "All three meters show flow below zero, while the temperature difference looks normal. A flow sensor fitted the wrong way round is a common cause. No shared cause was found, as they sit on three gateways with different install dates. The readings do not give a start date.",
+   "confidence": "low",
+   "based_on": [
+    2,
+    3,
+    4,
+    7,
+    9
+   ],
+   "owner": "site team",
+   "check": "Visit each apartment and check which way the flow sensor is fitted against the arrow on the meter. Refit any that are the wrong way round.",
+   "why": "Energy is still counted at about the usual rate, so the data cannot show if the bill is wrong. The flag does not change the bill tonight, but the readings cannot be fully trusted until fixed."
+  },
+  {
+   "group": "G30",
+   "title": "Impossible return temperature on one Block B apartment meter",
+   "cause": "The meter shows a return temperature of 120.0 C, which no meter could really see. A failed or disconnected sensor is the most likely cause. The meter is new, so a fitting fault is possible, but the card gives no start date from the readings.",
+   "confidence": "medium",
+   "based_on": [
+    2,
+    4,
+    6,
+    7
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and check the return sensor wiring and connection on the meter. Replace the sensor if it has failed.",
+   "why": "Energy is still counted at about the usual rate, so the data cannot show if the bill is wrong. The flag does not show a money loss yet."
+  }
+ ]
+}

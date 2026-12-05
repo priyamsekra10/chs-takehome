@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "Your technician was supposed to come on 28 Nov between 10 and 12 for cold room 1 and nobody came. Very disappointed. The alarm is still coming on and off.",
+ "caller_name": "Ravi Demo",
+ "company": "Meridian Logistics FZE",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "CR-MD-6602",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Cold room 1 temperature alarm coming on and off intermittently"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P3",
+ "urgency_reason": "Intermittent temperature alarm on chilled cold room; no reported loss of cooling.",
+ "requested_time": null,
+ "enquiry_en": "Why did the technician not attend the booked visit on 28 Nov between 10 and 12 for cold room 1?",
+ "summary_en": "Customer reports the booked technician visit on 28 Nov (10-12) for cold room 1 did not happen and is very disappointed. The cold room 1 temperature alarm is still coming on and off (open ticket TCK-24071)."
+}

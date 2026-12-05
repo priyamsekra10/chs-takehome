@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHS morning triage: review the draft work orders</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; background: #eef1f4; color: #17202a; }
+  select, input, button, textarea { font: inherit; color: inherit; }
+  select, input[type=text], textarea { padding: 6px 8px; border: 1px solid #c5ccd3; border-radius: 6px; background: #fff; }
+  button { padding: 6px 12px; border: 1px solid #c5ccd3; border-radius: 6px; background: #fff; cursor: pointer; }
+  button:hover { background: #f1f4f7; }
+  button.go { background: #14633f; border-color: #14633f; color: #fff; }
+  button.go:hover { background: #0f5334; }
+  button.stop { color: #9b1c1c; border-color: #e0b4b4; }
+  button:disabled { opacity: .5; cursor: default; }
+  .top { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; padding: 10px 18px; background: #fff; border-bottom: 1px solid #d5dbe1; }
+  .top b { font-size: 16px; }
+  .top label { color: #56616c; font-size: 13px; }
+  .top input[type=text] { width: 130px; }
+  .safe { margin-left: auto; color: #14633f; font-size: 13px; font-weight: 600; }
+  .wrap { padding: 16px 18px 40px; display: grid; gap: 16px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+  .tile { background: #fff; border: 1px solid #d5dbe1; border-radius: 10px; padding: 10px 12px; }
+  .tile small { display: block; color: #56616c; font-size: 12px; }
+  .tile strong { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .tile em { display: block; font-style: normal; color: #56616c; font-size: 12px; }
+  .money .tile { border-left: 4px solid #8a97a4; }
+  h2 { margin: 0 0 2px; font-size: 15px; }
+  h3 { margin: 14px 0 4px; font-size: 13px; color: #56616c; font-weight: 600; text-transform: none; }
+  .note { color: #56616c; font-size: 12px; }
+  main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(360px, 1fr); gap: 16px; align-items: start; }
+  @media (max-width: 1050px) { main { grid-template-columns: 1fr; } }
+  .card { background: #fff; border: 1px solid #d5dbe1; border-radius: 10px; padding: 14px 16px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 6px 0 4px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #e8ecf0; vertical-align: top; }
+  th { color: #56616c; font-weight: 500; font-size: 12px; white-space: nowrap; position: sticky; top: 0; background: #fff; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td:first-child { white-space: nowrap; font-weight: 600; }
+  tbody tr { cursor: pointer; }
+  tbody tr:hover { background: #f5f7f9; }
+  tbody tr.on { background: #e6f0fb; }
+  tbody tr.done td { color: #7b8691; }
+  .list { max-height: calc(100vh - 150px); overflow: auto; }
+  .tag { display: inline-block; padding: 0 8px; border-radius: 10px; font-size: 12px; background: #e8ecf0; white-space: nowrap; }
+  .tag.draft { background: #fff3cd; color: #6b4e00; }
+  .tag.approved { background: #d7f0e2; color: #0f5334; }
+  .tag.rejected { background: #f8dcdc; color: #8a1c1c; }
+  .tag.today { background: #f8dcdc; color: #8a1c1c; }
+  .detail { position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow: auto; }
+  dl { display: grid; grid-template-columns: 120px 1fr; gap: 4px 10px; margin: 8px 0; }
+  dt { color: #56616c; } dd { margin: 0; overflow-wrap: anywhere; }
+  p { margin: 2px 0 0; overflow-wrap: anywhere; }
+  ol.facts { margin: 4px 0 0; padding-left: 22px; }
+  ol.facts li { margin-bottom: 3px; color: #46515c; overflow-wrap: anywhere; }
+  ol.facts li.used { color: #17202a; font-weight: 600; }
+  .actions { margin-top: 14px; padding-top: 12px; border-top: 1px solid #e8ecf0; display: grid; gap: 10px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+  .row input[type=text], .row textarea { flex: 1; min-width: 180px; }
+  .row textarea { min-height: 60px; resize: vertical; }
+  .status { min-height: 18px; font-size: 13px; color: #14633f; }
+  .status.bad { color: #9b1c1c; }
+  ul.plain { margin: 6px 0 0; padding-left: 18px; }
+  pre { background: #f5f7f9; padding: 12px; border-radius: 6px; overflow: auto; max-height: 480px; font-size: 12px; white-space: pre-wrap; margin: 8px 0 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  .empty { padding: 30px; text-align: center; color: #56616c; }
+</style>
+</head>
+<body>
+<div class="top">
+  <b>CHS morning triage</b>
+  <span id="night" class="note"></span>
+  <label>Run <select id="run"></select></label>
+  <label>Reviewer <input type="text" id="by" autocomplete="off"></label>
+  <button id="triage"></button>
+  <span class="safe">Nothing is sent from this page. Every order is a draft until you approve it.</span>
+</div>
+<div class="wrap">
+  <div id="message" class="status"></div>
+  <div id="empty" class="card empty" hidden>No triage run yet. Press "Run triage" above, or run <code>uv run python -m part_b.triage</code> and reload.</div>
+  <div id="body" hidden>
+    <div class="wrap" style="padding:0">
+      <div class="tiles" id="counts"></div>
+      <div>
+        <div class="tiles money" id="money"></div>
+        <div class="note" style="margin-top:6px">AED per night, with the total so far under it. These are different kinds of money, so they are not added together.</div>
+      </div>
+      <div id="notes" class="card" hidden></div>
+      <main>
+        <div class="card">
+          <h2>Draft work orders, ranked by AED at risk per night</h2>
+          <div class="filters">
+            <label>Status <select id="f-status"><option value="">all</option><option>draft</option><option>approved</option><option>rejected</option></select></label>
+            <label>Owner <select id="f-owner"><option value="">all</option></select></label>
+            <span class="note" id="shown"></span>
+          </div>
+          <div class="list">
+            <table>
+              <thead><tr><th>Order</th><th>What and where</th><th>Money</th><th class="num">AED a night</th><th>Owner</th><th>Urgency</th><th>Status</th></tr></thead>
+              <tbody id="orders"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card detail" id="detail"><div class="empty">Pick an order on the left to see what the reviewer sees.</div></div>
+      </main>
+      <div class="card" id="quiet" hidden></div>
+      <details class="card"><summary>The full morning summary (the file summary.md)</summary><pre id="summary"></pre></details>
+    </div>
+  </div>
+</div>
+<script>
+// Everything from the data is put on the page as plain text (textContent), never as HTML.
+let state = null, picked = null;
+const $ = id => document.getElementById(id);
+const aed = n => Number(n).toLocaleString("en", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+function el(tag, props, ...kids) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (k === "class") node.className = v; else if (k.startsWith("on")) node.addEventListener(k.slice(2), v); else node[k] = v;
+  }
+  for (const kid of kids.flat()) if (kid !== null && kid !== undefined) node.append(kid);
+  return node;
+}
+
+function say(text, bad) { $("message").textContent = text || ""; $("message").className = "status" + (bad ? " bad" : ""); }
+
+async function call(path, body) {
+  const options = body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {};
+  const response = await fetch(path, options);
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error || "Something went wrong");
+  return data;
+}
+
+function show(data) {
+  const first = state === null;
+  state = data;
+  if (first) $("by").value = data.reviewer;
+  const run = $("run");
+  run.replaceChildren(...data.runs.map(name => el("option", { value: name, textContent: name, selected: name === data.run })));
+  const cost = { off: "live AI, about USD 0.18, about a minute", record: "live AI unless already saved", replay: "saved answers, free" };
+  $("triage").textContent = "Run triage on the sample night (" + (cost[data.mode] || data.mode) + ")";
+  $("triage").dataset.armed = "";
+  $("empty").hidden = data.run !== null;
+  $("body").hidden = data.run === null;
+  if (data.run === null) return;
+  $("night").textContent = "Night of " + data.night;
+  const count = status => data.orders.filter(o => o.status === status).length;
+  const tiles = [["Flags", data.flags], ["Meters flagged", data.meters], ["Groups", data.groups], ["Draft orders", data.orders.length],
+                 ["Still to review", count("draft")], ["Approved", count("approved")], ["Rejected", count("rejected")],
+                 ["Worded by the AI", data.by_ai + " of " + data.orders.length, "the rest by a plain template"]];
+  $("counts").replaceChildren(...tiles.map(([label, value, more]) => el("div", { class: "tile" }, el("small", { textContent: label }),
+    el("strong", { textContent: value }), more ? el("em", { textContent: more }) : null)));
+  $("money").replaceChildren(...data.money.map(m => el("div", { class: "tile" }, el("small", { textContent: m.kind }),
+    el("strong", { textContent: aed(m.per_night) }), el("em", { textContent: aed(m.so_far) + " so far, " + m.groups + " group(s)" }))));
+  $("notes").hidden = !data.notes.length;
+  $("notes").replaceChildren(el("h2", { textContent: "Notes on tonight's files" }), el("ul", { class: "plain" }, data.notes.map(n => el("li", { textContent: n }))));
+  const owners = [...new Set(data.orders.map(o => o.owner))].sort();
+  const chosen = $("f-owner").value;
+  $("f-owner").replaceChildren(el("option", { value: "", textContent: "all" }), ...owners.map(o => el("option", { textContent: o, selected: o === chosen })));
+  $("quiet").hidden = !data.no_action.length;
+  $("quiet").replaceChildren(el("h2", { textContent: "Flags that need no work order" }), el("ul", { class: "plain" },
+    data.no_action.map(g => el("li", { textContent: g.title + " (" + g.building.join(", ") + "): " + g.meters.join(", ") + ". " + g.why }))));
+  $("summary").textContent = data.summary;
+  if (!data.orders.some(o => o.id === picked)) picked = null;
+  list();
+  detail();
+}
+
+function place(o) {
+  const floors = o.where.floors;
+  return o.where.building.join(", ") + ", floor " + (floors.length > 1 ? floors[0] + " to " + floors[floors.length - 1] : floors[0]);
+}
+
+function list() {
+  const status = $("f-status").value, owner = $("f-owner").value;
+  const rows = state.orders.filter(o => (!status || o.status === status) && (!owner || o.owner === owner));
+  $("shown").textContent = rows.length + " of " + state.orders.length + " shown";
+  $("orders").replaceChildren(...rows.map(o => el("tr", { class: (o.id === picked ? "on " : "") + (o.status !== "draft" ? "done" : ""),
+      onclick: () => { picked = o.id; list(); detail(); } },
+    el("td", { textContent: o.id }),
+    el("td", {}, o.title, el("div", { class: "note", textContent: place(o) + " · " + o.where.meters.length + (o.where.meters.length > 1 ? " meters" : " meter") })),
+    el("td", { textContent: o.money.kind }),
+    el("td", { class: "num", textContent: aed(o.money.aed_per_night) }), el("td", { textContent: o.owner }),
+    el("td", {}, el("span", { class: "tag " + (o.urgency === "today" ? "today" : ""), textContent: o.urgency })),
+    el("td", {}, el("span", { class: "tag " + o.status, textContent: o.status })))));
+}
+
+function detail() {
+  const o = state.orders.find(x => x.id === picked);
+  if (!o) return $("detail").replaceChildren(el("div", { class: "empty", textContent: "Pick an order on the left to see what the reviewer sees." }));
+  const m = o.money, used = new Set(o.cause_based_on_facts.map(String));
+  const pair = (label, value) => [el("dt", { textContent: label }), el("dd", {}, value)];
+  const text = (title, body) => [el("h3", { textContent: title }), el("p", { textContent: body })];
+  const kids = [
+    el("div", { class: "row" }, el("h2", { textContent: o.id + ": " + o.title }), el("span", { class: "tag " + o.status, textContent: o.status })),
+    el("dl", {}, pair("For", o.owner), pair("Urgency", o.urgency), pair("Where", place(o)),
+      pair("Meters (" + o.where.meters.length + ")", o.where.meters.join(", ")),
+      o.where.gateways.length ? pair("Gateways", o.where.gateways.join(", ")) : null,
+      pair("Money", m.kind + ". AED " + aed(m.aed_per_night) + " a night, " + (m.older_than_the_readings ? "at least " : "") + "AED " + aed(m.aed_so_far) + " so far."),
+      pair("Why one group", o.why_grouped),
+      pair("Wording by", o.wording_by === "ai" ? "the AI, and it passed the code check" : "a plain template (the AI's text was not used)")),
+    text("What to check", o.what_to_check), text("Why it matters", o.why_it_matters),
+    text("Likely cause (confidence: " + o.confidence + ")", o.likely_cause),
+    el("h3", { textContent: "Evidence, worked out by code" + (used.size ? " (in bold: the facts the cause rests on)" : "") }),
+    el("ol", { class: "facts" }, o.evidence.map((fact, i) => el("li", { class: used.has(String(i + 1)) ? "used" : "", textContent: fact }))),
+  ];
+  if (o.history.length) kids.push(el("h3", { textContent: "History" }), el("ul", { class: "plain" },
+    o.history.map(h => el("li", { textContent: h.action + " by " + h.by + " at " + h.at + (h.note ? " (" + h.note + ")" : "") }))));
+  kids.push(o.status === "draft" ? actions(o) : el("div", { class: "actions note",
+    textContent: "This order is " + o.status + " and can no longer be changed here." + (o.status === "approved" ? " It is in approved_orders.json. Nothing was sent." : "") }));
+  $("detail").replaceChildren(...kids.flat());
+}
+
+function actions(o) {
+  const reason = el("input", { type: "text", placeholder: "Reason for rejecting (needed)" });
+  const field = el("select", {}, state.editable.map(f => el("option", { value: f, textContent: f.replaceAll("_", " ") })));
+  const holder = el("span", { style: "flex:1;display:flex" });
+  const input = () => holder.firstChild;
+  const fill = () => {
+    const options = state.choices[field.value];
+    holder.replaceChildren(options ? el("select", {}, options.map(c => el("option", { textContent: c, selected: c === o[field.value] })))
+                                   : el("textarea", { value: o[field.value] }));
+  };
+  field.addEventListener("change", fill);
+  fill();
+  const note = el("div", { class: "status" });
+  const send = async (action, body) => {
+    try {
+      show(await call("/api/runs/" + encodeURIComponent(state.run) + "/orders/" + o.id + "/" + action, { by: $("by").value, ...body }));
+      say(o.id + (action === "edit" ? " edited. It is still a draft." : " " + (action === "approve" ? "approved" : "rejected") + ".") + " Nothing was sent.");
+    } catch (e) { note.textContent = e.message; note.className = "status bad"; }
+  };
+  return el("div", { class: "actions" },
+    el("div", { class: "row" }, el("button", { class: "go", textContent: "Approve this order", onclick: () => send("approve", {}) }),
+      el("span", { class: "note", textContent: "Approving copies it to approved_orders.json. It does not send it." })),
+    el("div", { class: "row" }, reason, el("button", { class: "stop", textContent: "Reject", onclick: () => send("reject", { reason: reason.value }) })),
+    el("div", { class: "row" }, field, holder, el("button", { textContent: "Save edit", onclick: () => send("edit", { field: field.value, text: input().value }) })),
+    note);
+}
+
+async function load(run) {
+  try { show(await call("/api/state" + (run ? "?run=" + encodeURIComponent(run) : ""))); say(""); }
+  catch (e) { say(e.message, true); }
+}
+
+$("run").addEventListener("change", e => load(e.target.value));
+$("f-status").addEventListener("change", list);
+$("f-owner").addEventListener("change", list);
+$("triage").addEventListener("click", async e => {
+  const button = e.target;
+  if (state.mode !== "replay" && !button.dataset.armed) {   // a live run costs money: ask for a second click
+    button.dataset.armed = "1";
+    button.textContent = "Click again to run it with live AI";
+    return;
+  }
+  button.disabled = true;
+  say("Running the triage. With live AI this takes about a minute.");
+  try { show(await call("/api/triage", {})); say("New run ready: " + state.run + ". Every order is a draft."); }
+  catch (err) { say(err.message, true); }
+  button.disabled = false;
+});
+load();
+</script>
+</body>
+</html>

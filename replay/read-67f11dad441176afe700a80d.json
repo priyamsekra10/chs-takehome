@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "The reception AC is making a loud noise. No smoke, no burning smell, nothing dangerous, just annoying.",
+ "caller_name": "Dr. Sara Haddad",
+ "company": "Harbourview Dental Clinic",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "SPL-HD-4411",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "loud noise"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P4",
+ "urgency_reason": "Noise only; customer confirms no smoke, burning smell or danger.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "The reception split AC is making a loud noise. The customer reports no smoke, no burning smell and nothing dangerous, describing it as just annoying."
+}

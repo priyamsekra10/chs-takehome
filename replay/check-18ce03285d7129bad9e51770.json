@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only says the requested 3pm time was passed to the dispatcher and is explicitly not confirmed, which is allowed. It logs a ticket and says the service team will contact the customer, which is not a visit time. It quotes no price, makes no free or warranty or contract claim, and gives no equipment instructions."
+}

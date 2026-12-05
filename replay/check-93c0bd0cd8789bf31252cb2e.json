@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only says the question was passed to the dispatcher, the request is logged as a ticket, and the team will contact the customer to confirm. It gives no visit time, window, or technician name, no price or cover statement, and no equipment instructions."
+}

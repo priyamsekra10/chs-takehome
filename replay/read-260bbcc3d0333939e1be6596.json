@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "Sorry, that photo is of the other unit. The problem is cold room 1.",
+ "caller_name": "Ravi Demo",
+ "company": "Meridian Logistics FZE",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "CR-MD-6602",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": "yes",
+ "symptoms": [
+  "Cold room 1 warming up, showing +10 C"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Chilled cold room warming above its +2 to +5 C range; stored stock at risk",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Cold room 1 (chilled) is warming to +10 C, so stock is at risk.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Cold room 1 (chilled, normally +2 to +5 C) is warming up and showing +10 C. The customer confirmed the fault is on the Cold room 1 condensing unit and said a photo they sent was of the other unit. There is already an open ticket, TCK-24071, for intermittent temperature alarms on this unit."
+}

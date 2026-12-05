@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the case was logged as an emergency (TCK-30023) and sent to the duty team, which is allowed and gives no visit time or technician. It gives an emergency phone number, asks which cold room condensing unit is affected, and requests a serial number or nameplate photo. It mentions no price or cover and tells the customer to do nothing to the equipment."
+}

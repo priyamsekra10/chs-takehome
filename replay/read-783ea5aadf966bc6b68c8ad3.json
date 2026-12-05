@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "Sorry, wrong photo. It is the VRF unit on the roof.",
+ "caller_name": "Dr. Sara Haddad",
+ "company": "Harbourview Dental Clinic",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "VRF-HD-4410",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "not cooling"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "VRF outdoor unit serving treatment rooms 1-4 is not cooling; equipment down at a dental clinic, no stock or safety risk reported.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer reports the VRF outdoor unit on the roof (serves treatment rooms 1-4) is not cooling. Customer mentioned they had sent a wrong photo earlier; no photo or serial was provided in this message."
+}

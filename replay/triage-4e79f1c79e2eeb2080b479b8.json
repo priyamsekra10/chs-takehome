@@ -1,0 +1,111 @@
+{
+ "orders": [
+  {
+   "group": "G13",
+   "title": "Energy total stopped counting while water flowed, one apartment in Block A",
+   "cause": "Something changed on 2026-11-22, long after install, on a meter that worked normally before. The meter's own power still agrees with flow and temperature, so its sensors look fine, but the energy total is not counting. We do not know what changed on that date.",
+   "confidence": "medium",
+   "based_on": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look at the meter display. Ask what was done to this meter or its wiring around 2026-11-22. If the meter itself looks fine, the developer may need to check how its energy total is read.",
+   "why": "The energy total is not rising, so the bill is too low. This is lost revenue of about AED 19.87 a night, AED 99.33 so far."
+  },
+  {
+   "group": "G14",
+   "title": "Very low energy for the water used, one apartment in Block C",
+   "cause": "Something changed on 2026-11-18, long after install, on a meter that worked normally before. So this is not an install mistake. The meter's own power agrees with its sensors, so a bypass or a moved sensor is possible, but we cannot be sure.",
+   "confidence": "low",
+   "based_on": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look at the pipes and the sensor positions for a bypass or a moved sensor. Ask what was done there around 2026-11-18.",
+   "why": "The meter records far too little energy for the water that passes, so the bill is too low. This is lost revenue of about AED 18.66 a night, AED 167.90 so far."
+  },
+  {
+   "group": "G15",
+   "title": "Running total fell and went negative, one apartment in Block E",
+   "cause": "A negative total is a value no meter could really show, so a reading or decoding error is likely. A replaced meter or a wrong register read is also possible. The meter's own power still agrees with its sensors. We cannot tell which from this data.",
+   "confidence": "cannot tell",
+   "based_on": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    9,
+    10
+   ],
+   "owner": "developer",
+   "check": "Look at the raw readings and how the running total is decoded for this meter. If the data is correct, the site team should visit and check whether the meter was replaced.",
+   "why": "The bill cannot be trusted until the total is fixed. One usual night's bill of about AED 18.65 is held, so money is delayed and not lost."
+  },
+  {
+   "group": "G16",
+   "title": "Very low energy for the water used, one apartment in Block C",
+   "cause": "This fault is older than the readings in the file, so we do not know when it started. The meter's own power agrees with its sensors. A bypass or sensors in the wrong place is possible, but we cannot tell from this data.",
+   "confidence": "cannot tell",
+   "based_on": [
+    1,
+    2,
+    6,
+    7,
+    8
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look at the pipes and sensor positions for a bypass or wrongly placed sensors. Check the install records for this meter.",
+   "why": "The meter records far too little energy for the water that passes, so the bill is too low. This is lost revenue of about AED 16.01 a night, at least AED 208.16 so far."
+  },
+  {
+   "group": "G17",
+   "title": "Very low energy for the water used, one apartment in Block D",
+   "cause": "Something changed on 2026-11-16, long after install, on a meter that worked normally before. So this is not an install mistake. Its own power agrees with its sensors, so a bypass or a moved sensor is possible. We do not know what changed.",
+   "confidence": "low",
+   "based_on": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look for a bypass or a moved sensor. Ask what was done there around 2026-11-16.",
+   "why": "The meter records far too little energy for the water that passes, so the bill is too low. This is lost revenue of about AED 15.72 a night, AED 172.94 so far."
+  },
+  {
+   "group": "G18",
+   "title": "Very low energy for the water used, one apartment in Block A",
+   "cause": "Something changed on 2026-11-18, long after install, on a meter that worked normally before. So this is not an install mistake. Its own power agrees with its sensors, so a bypass or a moved sensor is possible. We do not know what changed.",
+   "confidence": "low",
+   "based_on": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look for a bypass or a moved sensor on the pipes. Ask what was done there around 2026-11-18.",
+   "why": "The meter records far too little energy for the water that passes, so the bill is too low. This is lost revenue of about AED 15.18 a night, AED 136.60 so far."
+  }
+ ]
+}

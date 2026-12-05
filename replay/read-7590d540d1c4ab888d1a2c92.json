@@ -1,0 +1,30 @@
+{
+ "language": "en",
+ "message_en": "Both of our ACs have stopped, the one in the shop and the one in the kitchen. Customers are complaining.",
+ "caller_name": "Mohammed Al Demo",
+ "company": "Sandstone Bakery LLC",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "SPL-SB-1288",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [
+  "SPL-SB-1289"
+ ],
+ "confirms_machine": null,
+ "symptoms": [
+  "Shop floor AC stopped",
+  "Kitchen AC stopped"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Customers are complaining",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "Both split ACs have stopped, with customer complaints affecting the business; no safety risk or stock at risk reported.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Both split ACs at Sandstone Bakery have stopped: the shop floor unit (SPL-SB-1288) and the kitchen/oven area unit (SPL-SB-1289). Customers are complaining."
+}

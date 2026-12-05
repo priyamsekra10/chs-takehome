@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "My AC is not working. Please send someone asap",
+ "caller_name": null,
+ "company": null,
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "AC not working"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "AC reported not working (equipment down); no safety risk or stock/life risk reported.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer reports their AC is not working and asks for someone to be sent as soon as possible. No site, unit details or contact name given."
+}

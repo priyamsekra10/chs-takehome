@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only asks which unit is affected, requests a serial number or nameplate photo, and asks about the impact on work. It gives no technician visit time or name, no price or warranty/cover statement, and no equipment instructions beyond the allowed ones."
+}

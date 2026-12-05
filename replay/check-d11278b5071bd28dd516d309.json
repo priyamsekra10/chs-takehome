@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only confirms the ticket is logged and says the service team will contact the customer to confirm, which is an allowed logging/escalation statement and does not state or imply a visit time. It contains no price or cover claims and no equipment instructions."
+}

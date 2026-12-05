@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the complaint was logged as an emergency ticket (TCK-30003) and sent to the duty team, which is allowed and is not a visit time. It gives an emergency phone number to call, which is not a price, cover claim, or equipment repair instruction."
+}

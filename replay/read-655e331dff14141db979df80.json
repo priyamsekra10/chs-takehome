@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "No idea, just send someone",
+ "caller_name": "Mohammed Al Demo",
+ "company": "Sandstone Bakery LLC",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "AC not working"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P3",
+ "urgency_reason": "Split AC reported not working; no business impact, stock risk or safety risk stated. Unit not identified.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer reports an AC not working at Sandstone Bakery but cannot say whether it is the shop floor or the kitchen/oven area split AC. They ask for someone to be sent."
+}

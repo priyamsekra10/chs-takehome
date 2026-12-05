@@ -1,0 +1,105 @@
+{
+ "orders": [
+  {
+   "group": "G19",
+   "title": "Very low energy recorded for water passed, one apartment in Block B",
+   "cause": "Something changed on 2026-11-15 on a meter that worked normally for a long time, so this is not an install mistake. The meter's own power still agrees with flow and temperature, so its sums are consistent with what its sensors read. We cannot say what changed without a visit.",
+   "confidence": "medium",
+   "based_on": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and look at where the temperature sensors sit on the pipes. Check for a bypass pipe around the meter. Ask what work was done on or near 2026-11-15.",
+   "why": "The bill is too low, so revenue is lost. It is about AED 14.90 a night and AED 178.80 so far."
+  },
+  {
+   "group": "G20",
+   "title": "Supply water too warm while flowing, two apartments in Block A",
+   "cause": "We cannot tell from this data. Only 2 meters are affected, on two different gateways, and each meter's own power agrees with its sensors. That points to a local cause such as a sensor or the cooling unit, but a plant problem is not ruled out. The card gives no start date from the readings.",
+   "confidence": "cannot tell",
+   "based_on": [
+    1,
+    2,
+    3,
+    6,
+    9,
+    10
+   ],
+   "owner": "site team",
+   "check": "Check the supply temperature sensors and the cooling units in both apartments. If they are fine, ask the plant operator to check the supply water temperature on the chilled water loop for this building.",
+   "why": "The meters are right but the apartments got less cooling. That means lower sales, about AED 13.36 a night and AED 45.55 so far, and a risk of complaints. It is not a billing error."
+  },
+  {
+   "group": "G21",
+   "title": "Energy stopped counting while water flowed, one apartment in Block A",
+   "cause": "Something changed on 2026-11-20 on a meter that worked normally for months after install, so this is not a setup mistake. The meter's own power still agrees with its sensors, so the fault is likely in how the meter adds up energy. We cannot say what changed on that date.",
+   "confidence": "medium",
+   "based_on": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and read the energy total on the meter display over a short time while water flows. Ask what work or changes happened on or near 2026-11-20. The meter may need to be replaced.",
+   "why": "The bill is too low, so revenue is lost. It is about AED 12.99 a night and AED 90.91 so far."
+  },
+  {
+   "group": "G22",
+   "title": "Very low energy recorded for water passed, one apartment in Block A",
+   "cause": "Something changed on 2026-11-17 on a meter that worked normally for a long time, so this is not an install mistake. The meter's own power still agrees with its sensors. A moved sensor or a bypass pipe is possible, but we cannot confirm it from this data.",
+   "confidence": "medium",
+   "based_on": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and check where the temperature sensors sit on the pipes. Look for a bypass around the meter. Ask what work was done on or near 2026-11-17.",
+   "why": "The bill is too low, so revenue is lost. It is about AED 12.37 a night and AED 123.71 so far."
+  },
+  {
+   "group": "G23",
+   "title": "Running total went down and reset to zero, one apartment in Block A",
+   "cause": "The running total dropped and went to zero in the same night. That fits a replaced meter or a memory reset, but we cannot tell from this data which one it was. The meter's power still agrees with its sensors, and the card gives no start date from the readings.",
+   "confidence": "cannot tell",
+   "based_on": [
+    2,
+    3,
+    5,
+    9,
+    10
+   ],
+   "owner": "site team",
+   "check": "Ask whether this meter was replaced or serviced recently. Read the total on the meter display and compare it with the stored reading. If the meter was not touched, the developer should check the data pipeline.",
+   "why": "The bill cannot be trusted until the total is fixed. One usual night's bill, AED 9.95, is held, so the money is delayed and not lost."
+  },
+  {
+   "group": "G24",
+   "title": "Energy stopped counting while water flowed, one apartment in Block A",
+   "cause": "Something changed on 2026-11-20 on a meter that worked normally for months after install, so this is not a setup mistake. The meter's own power still agrees with its sensors, so the fault is likely in how it adds up energy. The nightly check also flagged it on 2026-11-18, so the fault may have come and gone before.",
+   "confidence": "medium",
+   "based_on": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "owner": "site team",
+   "check": "Visit the apartment and read the energy total on the meter display while water flows. Ask what work or changes happened on or near 2026-11-20. The meter may need to be replaced.",
+   "why": "The bill is too low, so revenue is lost. It is about AED 7.12 a night and AED 49.83 so far."
+  }
+ ]
+}

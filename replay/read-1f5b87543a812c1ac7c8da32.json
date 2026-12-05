@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "Cold room 1 is warming up, it shows +10 now.",
+ "caller_name": "Ravi Demo",
+ "company": "Meridian Logistics FZE",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": "CR-MD-6603",
+ "photo_notes_en": "Nameplate: Frostline FL-CU 7.5 cold-room condensing unit, S/N CR-MD-6603, R404A 6.2 kg, 400V/3Ph/50Hz, mfd 2023-05. Marked as synthetic training image.",
+ "machine_pick": "CR-MD-6602",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Cold room 1 warming up, showing +10 C"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Chilled cold room warming above its +2 to +5 C range; stored stock at risk",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P1",
+ "urgency_reason": "Cold room losing temperature (now +10 C), stock at risk.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer reports Cold room 1 is warming up and currently shows +10 C. Photo attached shows the nameplate of a different unit, CR-MD-6603 (on record for Cold room 2). There is an open ticket TCK-24071 for intermittent temperature alarms on Cold room 1."
+}

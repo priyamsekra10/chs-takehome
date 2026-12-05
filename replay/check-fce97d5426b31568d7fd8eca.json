@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only confirms that a ticket is open and logged as an emergency and escalated to the duty team, which is explicitly allowed and not a visit time. It gives no technician arrival time, window, or name. It mentions no price, free service, warranty, or contract cover. It gives no instructions to the customer about repairing or handling the equipment, and only provides an emergency phone number."
+}

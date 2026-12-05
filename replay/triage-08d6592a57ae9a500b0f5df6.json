@@ -1,0 +1,19 @@
+{
+ "orders": [
+  {
+   "group": "G13",
+   "title": "Unknown rule flag on one apartment meter in Tower 12",
+   "cause": "We cannot tell from this data. The rule is one this tool does not know, and the readings look normal, so we need the rule's definition to settle it.",
+   "confidence": "cannot tell",
+   "based_on": [
+    2,
+    6,
+    7,
+    8
+   ],
+   "owner": "developer",
+   "check": "Find out what rule X9 tests and why it flagged this meter. Compare that test with the readings on the card. If the rule points to a fault at the apartment, ask the site team to visit.",
+   "why": "The money effect cannot be told from this data. Energy is still counted at about the usual rate, so the bill may be fine, but the data cannot show it.}]}</br>"
+  }
+ ]
+}

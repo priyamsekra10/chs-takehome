@@ -1,0 +1,28 @@
+{
+ "language": "ar",
+ "message_en": "Peace be upon you. I'm from Skyline Fitness Club. The AC unit in the gym/workout hall is making a loud noise and stops cooling every few minutes. Please help.",
+ "caller_name": "Khalid Demo",
+ "company": "Skyline Fitness Club",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "PAC-SF-3310",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Loud noise from unit",
+  "Stops cooling every few minutes"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P3",
+ "urgency_reason": "Intermittent loss of cooling with loud noise; unit still running intermittently, no safety risk or stock at risk reported.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "The AC unit serving the gym floor at Skyline Fitness Club is making a loud noise and stops cooling every few minutes. This matches the open ticket TCK-24066 for the same unit."
+}

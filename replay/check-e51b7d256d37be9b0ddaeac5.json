@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message thanks the customer and asks for their name and the device serial number or a photo of the data plate. It gives no technician visit time, names no technician, mentions no price or warranty/contract cover, and gives no repair instructions."
+}

@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "Compressor SC-LT-51281 keeps tripping on high temperature and line 2 is stopped.",
+ "caller_name": "Imran Demo",
+ "company": "Lotus Textile Factory",
+ "site": null,
+ "serial_in_text": "SC-LT-51281",
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": null,
+ "machine_pick_basis": null,
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "Compressor keeps tripping on high temperature"
+ ],
+ "error_codes": [],
+ "equipment_down": true,
+ "business_impact": "Production line 2 is stopped",
+ "safety_risk": false,
+ "customer_says_not_urgent": false,
+ "urgency": "P2",
+ "urgency_reason": "Production compressor repeatedly tripping on high temperature, stopping production line 2.",
+ "requested_time": null,
+ "enquiry_en": null,
+ "summary_en": "Customer reports compressor SC-LT-51281 keeps tripping on high temperature. Production line 2 is stopped as a result. The serial given does not match either compressor on record (SC-LT-51230 or SC-LT-51231)."
+}

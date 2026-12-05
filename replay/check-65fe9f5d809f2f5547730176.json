@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message thanks the customer and asks which split AC unit they mean (shop hall or kitchen/oven area), or for the serial number or a photo of the data plate. It gives no visit time, technician name, price, warranty or cover, and no equipment instructions beyond requesting identifying information."
+}

@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message says the ticket was logged and escalated to the duty team, which is allowed and not a visit time. It gives no technician name or arrival time and no price or warranty claim. It asks which unit is affected and requests a serial number or nameplate photo, which is not a repair instruction."
+}

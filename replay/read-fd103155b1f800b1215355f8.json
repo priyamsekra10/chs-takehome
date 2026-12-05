@@ -1,0 +1,27 @@
+{
+ "language": "en",
+ "message_en": "The AC in studio 2 is a bit noisy. Not urgent, classes are running fine. Can someone look at it this week?",
+ "caller_name": "Maria Demo",
+ "company": "Skyline Fitness Club",
+ "site": null,
+ "serial_in_text": null,
+ "serial_in_photo": null,
+ "photo_notes_en": null,
+ "machine_pick": "AHU-SF-3311",
+ "machine_pick_basis": "named_by_customer",
+ "also_reported": [],
+ "confirms_machine": null,
+ "symptoms": [
+  "AC in studio 2 is a bit noisy"
+ ],
+ "error_codes": [],
+ "equipment_down": false,
+ "business_impact": null,
+ "safety_risk": false,
+ "customer_says_not_urgent": true,
+ "urgency": "P4",
+ "urgency_reason": "Noise only; customer says not urgent and classes are running fine.",
+ "requested_time": "this week",
+ "enquiry_en": null,
+ "summary_en": "The AC serving Studio 2 is a bit noisy. The customer says it is not urgent and classes are running normally. They ask for a visit this week."
+}

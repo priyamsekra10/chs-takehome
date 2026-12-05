@@ -1,0 +1,6 @@
+{
+ "promises_time": false,
+ "mentions_price_or_cover": false,
+ "gives_repair_instructions": false,
+ "reason": "The message only asks the customer which unit needs service and requests a serial number or nameplate photo. It gives no visit time or technician name, no price or warranty/cover statement, and no instructions to act on the equipment."
+}
